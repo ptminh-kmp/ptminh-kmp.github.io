@@ -3,9 +3,9 @@ title: Privacy Policy EN
 app: moneywise
 customSlug: privacy-policy
 lang: en
-description: Privacy policy for MoneyWise app
+description: Privacy policy for the Monny app (formerly MoneyWise)
 published: 2024-01-01
-updated: 2026-04-13T06:34:00
+updated: 2026-12-02T00:00:00
 category: ''
 tags:
   - privacy
@@ -14,188 +14,119 @@ image: ''
 draft: false
 ---
 
-# MoneyWise  
+# Monny
 
 ## Privacy Policy
 
-We believe your financial data is deeply personal. This policy explains exactly what we collect, why, and what we never do.
+Monny (formerly MoneyWise) helps you track subscriptions, bills, installments, credit cards and everyday income and expenses. Your financial data is personal, so this policy explains exactly what the app collects, why, and what it never does.
 
-**Last updated:** April 12, 2026
-**Effective:** April 12, 2026  
-
-***
-
-> **The short version:**  
-> MoneyWise stores your financial data locally on your device by default. We do not sell your data. We do not share it with advertisers. Cloud backup is opt-in only, available to Pro subscribers.
+**Last updated:** December 2, 2026
+**Effective:** December 2, 2026
 
 ***
 
-## 1. Who We Are
-
-MoneyWise ("the App," "we," "us," or "our") is a personal finance management application developed and operated by an independent developer.
-Contact: support@moneywise.app  
-
-This Privacy Policy applies to the MoneyWise mobile application on iOS and Android, and related services.
+> **The short version:**
+> Your financial data (payments, transactions, wallets, cards, debts, notes) is stored **only on your device** and is never uploaded to our servers. We do not sell your data. The free version shows ads from Google AdMob; Monny Pro removes them.
 
 ***
 
-## 2. Data We Collect and Why
+## 1. Who we are
 
-### 2.1 Data you provide directly
+Monny ("the App", "we", "us") is developed and operated by an independent developer, Pham Tuan Minh (Minixium).
+Contact: **ptminh.gun@gmail.com**
 
-You enter financial data such as:
-
-- Transaction amounts  
-- Wallet balances  
-- Debt records  
-- Categories  
-- Contacts  
-- Notes  
-
-Stored locally using SQLite.
-Not transmitted unless you enable cloud backup.
+This policy applies to the Monny app on iOS and Android.
 
 ***
 
-### 2.2 Data collected automatically
+## 2. Data stored on your device
 
-| Data type | Purpose | Shared? | Retained |
-| --- | --- | --- | --- |
-| Crash reports | Fix bugs | No | 30 days |
-| Anonymous usage | Feature usage | No | 90 days |
-| Device + OS | Compatibility | No | 90 days |
-| App version | Debugging | No | 90 days |
+Everything you enter stays in a local database on your device:
 
-All analytics are anonymized.
+- Recurring payments (subscriptions, bills, installments), payment periods and reminders
+- Wallets, bank accounts, credit cards (limits, statement and due days) and their balances
+- Income and expense transactions, categories and notes
+- Personal debts (money lent or borrowed) and contact names you type in
 
-***
-
-### 2.3 Advertising (Free tier only)
-
-- Uses Google AdMob  
-- May collect advertising ID (IDFA / GAID)  
-- You can disable personalized ads in device settings  
-
-No ads for Pro users.
+This data is **not transmitted** to us or to any third party. Home screen widgets read a summary of it through an on-device App Group. Reminders are scheduled as local notifications on your device.
 
 ***
 
-### 2.4 In-App Purchases
+## 3. Optional account (sign-in)
 
-Handled by Apple / Google.
-We only receive confirmation — no billing details.
+Signing in is **optional**; the app works fully without an account. If you choose to sign in with email, Google or Apple, we use **Firebase Authentication (Google)** to manage your account. Firebase processes:
 
-***
+- Email address, display name (if provided by Google/Apple) and a user ID
 
-### 2.5 Bank notification data (Android, opt-in)
-
-- Reads notification text from banking apps  
-- Processed **on-device only**  
-- Never sent to servers  
+The account is used to identify you and to keep your Monny Pro purchase across devices. Your financial data is **not** uploaded to your account. You can delete your account at any time in **Settings → Account → Delete account**.
 
 ***
 
-### 2.6 Cloud backup (Pro, opt-in)
+## 4. Purchases (Monny Pro)
 
-- Encrypted data stored via Supabase  
-- Requires account  
-- Only accessible by you  
-
-***
-
-## 3. Data We Never Collect
-
-- Bank credentials  
-- Payment card details  
-- Precise location  
-- Contacts (unless imported)  
-- Photos (unless attached manually)  
-- Biometric data  
+Payments are processed by the **Apple App Store** or **Google Play**; we never see your card or billing details.
+We use **RevenueCat** to verify purchases and unlock Pro. RevenueCat receives your purchase history (product, date, status) and an app user ID (an anonymous ID, or your Firebase user ID if you are signed in).
 
 ***
 
-## 4. How We Use Your Data
+## 5. Advertising (free version only)
 
-- Operate and improve the app  
-- Fix issues  
-- Verify subscriptions  
-- Respond to support  
-- Send important updates  
+The free version shows ads from **Google AdMob**. To serve and measure ads, Google may collect:
 
-***
+- Device identifiers, including the advertising identifier (IDFA on iOS — only if you allow tracking in the App Tracking Transparency prompt; GAID on Android)
+- Device and app information, IP address and approximate location derived from it
+- Ad interactions and diagnostic data
 
-## 5. Data Sharing
-
-We do NOT sell data.
-
-| Recipient | Data | Purpose |
-| --- | --- | --- |
-| Google AdMob | Ad ID | Ads |
-| Apple / Google | Purchase confirmation | Subscription |
-| Supabase | Encrypted data | Backup |
-| Crash service | Logs | Stability |
+In the EEA, UK and Switzerland we ask for your consent through Google's consent message before ads are personalised, and you can change your choice later in **Settings → Ad privacy choices**. On iOS you can change tracking permission in **Settings → Privacy & Security → Tracking**.
+Monny Pro users see no ads and the ad SDK is not initialised for them.
+Google's privacy policy: https://policies.google.com/privacy
 
 ***
 
-## 6. Data Retention and Deletion
+## 6. Data we never collect
 
-- Local data deleted when app is uninstalled  
-- Cloud data deleted when account is removed  
+- Bank login credentials or card numbers
+- Precise location
+- Your device contacts or photos
+- Biometric data (Face ID / fingerprint is handled entirely by your device's operating system)
 
-Delete account via:
-**Settings → Account → Delete account**  
-
-***
-
-## 7. Security
-
-- TLS 1.3 + AES-256 encryption  
-- PIN / biometric lock  
-- Token-based authentication  
+We do not use our own analytics or crash-reporting SDK.
 
 ***
 
-## 8. Children's Privacy
+## 7. Other services
 
-Not for children under 13.
-We delete such data if discovered.
-
-***
-
-## 9. Your Rights
-
-You may:
-
-- Access data  
-- Correct data  
-- Delete data  
-- Restrict processing  
-- Export data  
-- Withdraw consent  
-
-Contact: ptminh.gun@gmail.com
+- **Bank list (VietQR):** when you add a bank wallet, the app downloads the public list of bank names and logos from api.vietqr.io. No personal data is sent.
 
 ***
 
-## 10. Third-Party Services
+## 8. Retention and deletion
 
-- Google AdMob  
-- Apple App Store / Google Play  
-- Supabase  
-- Exchange rate API  
+- Data on your device is deleted when you delete it in the app or uninstall the app.
+- Your account (if any) is deleted when you choose **Delete account**.
+- Purchase records are kept by Apple/Google and RevenueCat as required to provide the subscription and for legal/accounting purposes.
+
+***
+
+## 9. Children
+
+Monny is not directed to children under 13 and we do not knowingly collect their personal data.
+
+***
+
+## 10. Your rights
+
+You can access, correct or delete your data directly in the app at any time. For account-related requests or questions, contact **ptminh.gun@gmail.com** — we reply within 72 hours.
 
 ***
 
 ## 11. Changes
 
-We may update this policy.
-Significant changes will be notified in-app.
+We may update this policy. Material changes will be announced in the app and the "Last updated" date above will change.
 
 ***
 
 ## 12. Contact
 
 📧 ptminh.gun@gmail.com
-🌐 https://minixium.com/en/moneywise/privacy-policy
-
-Response time: within 72 hours
+🌐 https://minixium.com/en/moneywise/privacy-policy/
