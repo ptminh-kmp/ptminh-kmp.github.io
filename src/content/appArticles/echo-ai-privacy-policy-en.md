@@ -1,0 +1,133 @@
+---
+title: Privacy Policy EN
+app: echo-ai
+customSlug: privacy-policy
+lang: en
+description: Privacy policy for the Echo AI app
+published: 2026-12-16
+updated: 2026-12-16
+category: ''
+tags:
+  - privacy
+  - policy
+image: ''
+draft: false
+---
+
+# Echo AI
+
+## Privacy Policy
+
+Echo AI records meetings, shows live captions, and turns them into transcripts and notes. It also turns short dictations into text. This policy explains what the app collects, who processes it, how long it is kept and how to delete it.
+
+**Last updated:** December 16, 2026
+**Effective:** December 16, 2026
+
+***
+
+> **The short version:**
+> Your recordings are sent to our server and to the AI providers listed below to create captions, transcripts and notes. We do not sell your data, show ads or track you across other apps. You can delete your account and its data in the app at any time.
+
+***
+
+## 1. Who we are
+
+Echo AI ("the App", "we", "us") is published by **Minixium**.
+Contact: **ptminh.gun@gmail.com**
+
+This policy applies to the Echo AI app on iOS and Android.
+
+***
+
+## 2. Data we collect
+
+- **Account:** your email address and a user ID. Your password is handled by Firebase Authentication; we never see or store it.
+- **Meeting recordings:** the audio you record, its date and its length.
+- **Content created from your recordings:** captions, transcripts, translations, notes, and the instructions you give the AI.
+- **Dictation:** the resulting text and its length. Dictation audio is processed to create the text and is not stored on our server.
+- **Personal dictionary and preferences:** words you add, note style and language settings.
+- **Usage:** AI minutes and commands used, to apply plan limits and monitor costs.
+- **Crash reports:** device model, operating system version, app version and technical details of the error. We do not attach your email or user ID.
+- **Server logs:** IP address, time and type of requests, and technical identifiers such as your user ID, for security and troubleshooting.
+
+The microphone is used only for a recording or dictation that you start. A meeting recording continues when the screen is locked or another app is open, until you stop it.
+
+***
+
+## 3. How we use data
+
+We use this data to provide captions, transcripts, notes and playback; to manage your account and plan limits; to keep the service secure; and to fix errors. We do not use it for advertising.
+
+***
+
+## 4. Who processes your data
+
+- **Groq:** receives audio and your dictionary words to convert speech into text.
+- **Google (Gemini API):** receives transcripts, dictation text, dictionary words and your instructions to translate, clean up text and write notes.
+- **OpenRouter:** may be used instead of the providers above if we switch or they are unavailable. It receives the same kind of data and passes it to an AI model provider.
+- **Google Firebase:** manages sign-in and password reset emails (Authentication) and receives crash reports (Crashlytics).
+- **Cloudflare R2:** stores meeting audio and database backups.
+- **Google Fonts:** the app may download fonts from Google, which receives your IP address.
+
+These providers process data under their own terms and privacy policies, and may do so outside your country. Privacy policies: [Groq](https://groq.com/privacy-policy), [Google](https://policies.google.com/privacy), [OpenRouter](https://openrouter.ai/privacy), [Cloudflare](https://www.cloudflare.com/privacypolicy/).
+
+We may also disclose data when the law requires it.
+
+***
+
+## 5. Recording other people
+
+Meetings often include other people's voices and information. Tell participants and get their consent where the law requires it before you record.
+
+***
+
+## 6. How long we keep data
+
+- **Meeting audio on the free plan:** deleted from our storage about 30 days after it reaches our server. Transcripts and notes are kept.
+- **Account, transcripts, notes, dictations and dictionary:** kept until you delete your account. You can also delete individual dictations and dictionary words in the app.
+- **Recordings that have not been uploaded:** stay on your device until they are uploaded or you delete them or the app.
+- **Database backups:** deleted data can remain in backups for up to 8 days.
+- **Server logs:** up to 30 days.
+- **Crash reports:** kept by Firebase Crashlytics for its standard retention period.
+
+***
+
+## 7. Delete your account and data
+
+**In the app:** open **Settings (Cài đặt) → Delete account (Xoá tài khoản)** and confirm with your password.
+
+**Without the app:** email **ptminh.gun@gmail.com** from the address of your account with the subject "Delete Echo AI account". We will confirm by email when it is done.
+
+Deleting your account removes your sign-in, recordings, transcripts, notes, dictations, dictionary and usage history. Backups and server logs expire as described in section 6. Recordings that were never uploaded are on your device; remove them by uninstalling the app.
+
+***
+
+## 8. Your rights
+
+Depending on where you live, you may have the right to access, correct, export or delete your data, or to withdraw your consent. Email **ptminh.gun@gmail.com** to make a request.
+
+***
+
+## 9. Security
+
+Data sent between the app and our server is encrypted in transit, and access to recordings requires your account. No system is completely secure, so please do not record information you are not permitted to share.
+
+***
+
+## 10. Children
+
+Echo AI is not directed to children under 13 and we do not knowingly collect their personal data. If you believe a child has given us data, contact us and we will delete it.
+
+***
+
+## 11. Changes
+
+We may update this policy. The "Last updated" date above will change, and we will announce material changes in the app.
+
+***
+
+## 12. Contact
+
+Minixium
+📧 ptminh.gun@gmail.com
+🌐 https://minixium.com/en/echo-ai/privacy-policy/
