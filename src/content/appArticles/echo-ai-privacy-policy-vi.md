@@ -38,7 +38,7 @@ Chính sách này áp dụng cho ứng dụng Echo AI trên iOS và Android.
 
 ## 2. Dữ liệu chúng tôi thu thập
 
-- **Tài khoản:** địa chỉ email và mã người dùng. Mật khẩu do Firebase Authentication xử lý; chúng tôi không thấy và không lưu mật khẩu.
+- **Tài khoản:** địa chỉ email, mã người dùng và tên nếu có. Bạn có thể đăng nhập bằng email, Google hoặc Apple; khi đó Google hoặc Apple cung cấp tên và email của bạn (Apple cho phép ẩn email). Mật khẩu do Firebase Authentication xử lý; chúng tôi không thấy và không lưu mật khẩu.
 - **Bản ghi cuộc họp:** âm thanh bạn ghi, ngày giờ và thời lượng.
 - **Nội dung tạo từ bản ghi:** phụ đề, bản chép lời, bản dịch, ghi chú và các yêu cầu bạn gửi cho AI.
 - **Đọc chính tả:** văn bản kết quả và thời lượng. Âm thanh đọc chính tả chỉ được xử lý để tạo văn bản, không lưu trên máy chủ của chúng tôi.
@@ -58,6 +58,8 @@ Chúng tôi dùng dữ liệu để tạo phụ đề, bản chép lời, ghi ch
 ***
 
 ## 4. Ai xử lý dữ liệu của bạn
+
+Ứng dụng xin phép bạn trước khi gửi dữ liệu tới các dịch vụ AI. Bạn có thể rút lại sự đồng ý trong **Cài đặt**; khi đó bạn không dùng được ứng dụng cho tới khi đồng ý lại.
 
 - **Groq:** nhận âm thanh và các từ trong từ điển của bạn để chuyển giọng nói thành văn bản.
 - **Google (Gemini API):** nhận bản chép lời, văn bản đọc chính tả, từ trong từ điển và yêu cầu của bạn để dịch, làm sạch văn bản và viết ghi chú.
@@ -81,7 +83,7 @@ Cuộc họp thường có giọng nói và thông tin của người khác. Hã
 ## 6. Thời gian lưu trữ
 
 - **Âm thanh cuộc họp ở gói miễn phí:** bị xoá khỏi kho lưu trữ khoảng 30 ngày sau khi tới máy chủ. Bản chép lời và ghi chú được giữ lại.
-- **Tài khoản, bản chép lời, ghi chú, văn bản đọc chính tả và từ điển:** được giữ cho tới khi bạn xoá tài khoản. Bạn cũng có thể xoá từng văn bản đọc chính tả và từng từ trong từ điển ngay trong ứng dụng.
+- **Tài khoản, bản chép lời, ghi chú, văn bản đọc chính tả và từ điển:** được giữ cho tới khi bạn xoá tài khoản. Bạn cũng có thể xoá từng bản ghi, văn bản đọc chính tả, từ trong từ điển, hoặc toàn bộ lịch sử ngay trong ứng dụng.
 - **Bản ghi chưa tải lên:** nằm trên thiết bị cho tới khi được tải lên, hoặc khi bạn xoá bản ghi hay gỡ ứng dụng.
 - **Bản sao lưu cơ sở dữ liệu:** dữ liệu đã xoá có thể còn trong bản sao lưu tối đa 8 ngày.
 - **Nhật ký máy chủ:** tối đa 30 ngày.
@@ -91,7 +93,7 @@ Cuộc họp thường có giọng nói và thông tin của người khác. Hã
 
 ## 7. Xoá tài khoản và dữ liệu
 
-**Trong ứng dụng:** mở **Cài đặt → Xoá tài khoản** và xác nhận bằng mật khẩu.
+**Trong ứng dụng:** mở **Cài đặt → Xoá tài khoản** và xác nhận bằng mật khẩu, hoặc bằng Google hay Apple nếu bạn đăng nhập theo cách đó.
 
 **Khi không còn ứng dụng:** gửi email từ địa chỉ của tài khoản tới **ptminh.gun@gmail.com** với tiêu đề "Xoá tài khoản Echo AI". Chúng tôi sẽ xác nhận qua email khi hoàn tất.
 

@@ -41,7 +41,7 @@ This policy applies to the Echo AI app on iOS and Android.
 
 ## 2. Data we collect
 
-- **Account:** your email address and a user ID. Your password is handled by Firebase Authentication; we never see or store it.
+- **Account:** your email address, a user ID and, if provided, your name. You can sign in with email, Google or Apple; Google or Apple then gives us your name and email address (Apple lets you hide your email). Passwords are handled by Firebase Authentication; we never see or store them.
 - **Meeting recordings:** the audio you record, its date and its length.
 - **Content created from your recordings:** captions, transcripts, translations, notes, and the instructions you give the AI.
 - **Dictation:** the resulting text and its length. Dictation audio is processed to create the text and is not stored on our server.
@@ -61,6 +61,8 @@ We use this data to provide captions, transcripts, notes and playback; to manage
 ***
 
 ## 4. Who processes your data
+
+The app asks for your permission before any data is sent to the AI providers. You can withdraw it in **Settings (Cài đặt)**; you then cannot use the app until you agree again.
 
 - **Groq:** receives audio and your dictionary words to convert speech into text.
 - **Google (Gemini API):** receives transcripts, dictation text, dictionary words and your instructions to translate, clean up text and write notes.
@@ -84,7 +86,7 @@ Meetings often include other people's voices and information. Tell participants 
 ## 6. How long we keep data
 
 - **Meeting audio on the free plan:** deleted from our storage about 30 days after it reaches our server. Transcripts and notes are kept.
-- **Account, transcripts, notes, dictations and dictionary:** kept until you delete your account. You can also delete individual dictations and dictionary words in the app.
+- **Account, transcripts, notes, dictations and dictionary:** kept until you delete your account. You can also delete individual recordings, dictations and dictionary words, or your whole history, in the app.
 - **Recordings that have not been uploaded:** stay on your device until they are uploaded or you delete them or the app.
 - **Database backups:** deleted data can remain in backups for up to 8 days.
 - **Server logs:** up to 30 days.
@@ -94,7 +96,7 @@ Meetings often include other people's voices and information. Tell participants 
 
 ## 7. Delete your account and data
 
-**In the app:** open **Settings (Cài đặt) → Delete account (Xoá tài khoản)** and confirm with your password.
+**In the app:** open **Settings (Cài đặt) → Delete account (Xoá tài khoản)** and confirm with your password, or with Google or Apple if you sign in that way.
 
 **Without the app:** email **ptminh.gun@gmail.com** from the address of your account with the subject "Delete Echo AI account". We will confirm by email when it is done.
 
