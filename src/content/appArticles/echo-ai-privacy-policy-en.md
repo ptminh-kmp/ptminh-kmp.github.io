@@ -5,7 +5,7 @@ customSlug: privacy-policy
 lang: en
 description: Privacy policy for the Echo AI app
 published: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-17
 category: ''
 tags:
   - privacy
@@ -20,7 +20,7 @@ draft: false
 
 Echo AI records meetings, shows live captions, and turns them into transcripts and notes. It also turns short dictations into text. This policy explains what the app collects, who processes it, how long it is kept and how to delete it.
 
-**Last updated:** December 16, 2026
+**Last updated:** December 17, 2026
 **Effective:** December 16, 2026
 
 ***
@@ -47,6 +47,7 @@ This policy applies to the Echo AI app on iOS and Android.
 - **Dictation:** the resulting text and its length. Dictation audio is processed to create the text and is not stored on our server.
 - **Personal dictionary and preferences:** words you add, note style and language settings.
 - **Usage:** AI minutes and commands used, to apply plan limits and monitor costs.
+- **Feedback:** your ratings of notes, transcripts and other AI results, the reasons you choose and any comment you write. A rating is stored with your account and the AI model used; the rated text is not copied into it.
 - **Crash reports:** device model, operating system version, app version and technical details of the error. We do not attach your email or user ID.
 - **Server logs:** IP address, time and type of requests, and technical identifiers such as your user ID, for security and troubleshooting.
 
@@ -56,7 +57,7 @@ The microphone is used only for a recording or dictation that you start. A meeti
 
 ## 3. How we use data
 
-We use this data to provide captions, transcripts, notes and playback; to manage your account and plan limits; to keep the service secure; and to fix errors. We do not use it for advertising.
+We use this data to provide captions, transcripts, notes and playback; to manage your account and plan limits; to keep the service secure; and to fix errors. We use feedback to compare and improve the AI models and instructions behind the app. We do not use it for advertising.
 
 ***
 
@@ -88,6 +89,7 @@ Meetings often include other people's voices and information. Tell participants 
 - **Meeting audio on the free plan:** deleted from our storage about 30 days after it reaches our server. Transcripts and notes are kept.
 - **Account, transcripts, notes, dictations and dictionary:** kept until you delete your account. You can also delete individual recordings, dictations and dictionary words, or your whole history, in the app.
 - **Recordings that have not been uploaded:** stay on your device until they are uploaded or you delete them or the app.
+- **Feedback:** kept until you remove the rating, delete the rated recording or dictation, or delete your account.
 - **Database backups:** deleted data can remain in backups for up to 8 days.
 - **Server logs:** up to 30 days.
 - **Crash reports:** kept by Firebase Crashlytics for its standard retention period.
@@ -100,7 +102,7 @@ Meetings often include other people's voices and information. Tell participants 
 
 **Without the app:** email **ptminh.gun@gmail.com** from the address of your account with the subject "Delete Echo AI account". We will confirm by email when it is done.
 
-Deleting your account removes your sign-in, recordings, transcripts, notes, dictations, dictionary and usage history. Backups and server logs expire as described in section 6. Recordings that were never uploaded are on your device; remove them by uninstalling the app.
+Deleting your account removes your sign-in, recordings, transcripts, notes, dictations, dictionary, feedback and usage history. Backups and server logs expire as described in section 6. Recordings that were never uploaded are on your device; remove them by uninstalling the app.
 
 ***
 
