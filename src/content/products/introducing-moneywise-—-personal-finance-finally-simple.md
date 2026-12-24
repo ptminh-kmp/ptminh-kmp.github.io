@@ -16,7 +16,7 @@ tags:
   - personal finance
   - flutter
 lang: en
-draft: false
+draft: true
 ---
 
 Managing personal finances shouldn't feel like a second job. Yet most of us are stuck choosing between heavyweight apps that demand a monthly subscription before you've even entered your first transaction, or spreadsheets that require a degree in accounting to maintain.
