@@ -3,9 +3,9 @@ title: Privacy Policy EN
 app: echo-ai
 customSlug: privacy-policy
 lang: en
-description: Privacy policy for the Echo AI app
+description: Privacy policy for the Verbo app
 published: 2026-12-16
-updated: 2026-12-19
+updated: 2026-12-24
 category: ''
 tags:
   - privacy
@@ -14,13 +14,13 @@ image: ''
 draft: false
 ---
 
-# Echo AI
+# Verbo
 
 ## Privacy Policy
 
-Echo AI records meetings, shows live captions, and turns them into transcripts and notes. It also turns short dictations into text. This policy explains what the app collects, who processes it, how long it is kept and how to delete it.
+Verbo records meetings, shows live captions, and turns them into transcripts and notes. It also turns short dictations into text. This policy explains what the app collects, who processes it, how long it is kept and how to delete it.
 
-**Last updated:** December 19, 2026
+**Last updated:** December 24, 2026
 **Effective:** December 16, 2026
 
 ***
@@ -32,10 +32,10 @@ Echo AI records meetings, shows live captions, and turns them into transcripts a
 
 ## 1. Who we are
 
-Echo AI ("the App", "we", "us") is published by **Minixium**.
+Verbo ("the App", "we", "us") is published by **Minixium**.
 Contact: **ptminh.gun@gmail.com**
 
-This policy applies to the Echo AI app on iOS and Android.
+This policy applies to the Verbo app on iOS and Android.
 
 ***
 
@@ -47,7 +47,7 @@ This policy applies to the Echo AI app on iOS and Android.
 - **Dictation:** the resulting text and its length. Dictation audio is processed to create the text and is not stored on our server.
 - **Personal dictionary and preferences:** words you add, note style and language settings.
 - **Usage:** AI minutes and commands used, to apply plan limits and monitor costs.
-- **Purchases:** if you subscribe to Echo AI Pro or buy AI hours, we receive the product, transaction ID, purchase and expiry dates, price, currency, country and whether it is a trial, together with your user ID. Payment is handled by Apple; we never see your card or Apple Account details. We store your plan, its end date, your remaining bought hours and the transaction IDs.
+- **Purchases:** if you subscribe to Verbo Pro or buy AI hours, we receive the product, transaction ID, purchase and expiry dates, price, currency, country and whether it is a trial, together with your user ID. Payment is handled by Apple; we never see your card or Apple Account details. We store your plan, its end date, your remaining bought hours and the transaction IDs.
 - **Feedback:** your ratings of notes, transcripts and other AI results, the reasons you choose and any comment you write. A rating is stored with your account and the AI model used; the rated text is not copied into it.
 - **Crash reports:** device model, operating system version, app version and technical details of the error. We do not attach your email or user ID.
 - **Server logs:** IP address, time and type of requests, and technical identifiers such as your user ID, for security and troubleshooting.
@@ -89,7 +89,7 @@ Meetings often include other people's voices and information. Tell participants 
 
 ## 6. How long we keep data
 
-- **Meeting audio on the free plan:** deleted from our storage about 30 days after it reaches our server. Transcripts and notes are kept. With Echo AI Pro, audio is kept while the subscription is active; once it ends, the 30-day rule applies again.
+- **Meeting audio on the free plan:** deleted from our storage about 30 days after it reaches our server. Transcripts and notes are kept. With Verbo Pro, audio is kept while the subscription is active; once it ends, the 30-day rule applies again.
 - **Purchase records:** kept on our server until you delete your account. Apple and RevenueCat keep their own purchase records as required for accounting, tax and fraud prevention, under their policies.
 - **Account, transcripts, notes, dictations and dictionary:** kept until you delete your account. You can also delete individual recordings, dictations and dictionary words, or your whole history, in the app.
 - **Recordings that have not been uploaded:** stay on your device until they are uploaded or you delete them or the app.
@@ -104,7 +104,7 @@ Meetings often include other people's voices and information. Tell participants 
 
 **In the app:** open **Settings (Cài đặt) → Delete account (Xoá tài khoản)** and confirm with your password, or with Google or Apple if you sign in that way.
 
-**Without the app:** email **ptminh.gun@gmail.com** from the address of your account with the subject "Delete Echo AI account". We will confirm by email when it is done.
+**Without the app:** email **ptminh.gun@gmail.com** from the address of your account with the subject "Delete Verbo account". We will confirm by email when it is done.
 
 Deleting your account removes your sign-in, recordings, transcripts, notes, dictations, dictionary, feedback and usage history. Backups and server logs expire as described in section 6. Recordings that were never uploaded are on your device; remove them by uninstalling the app.
 
@@ -126,7 +126,7 @@ Data sent between the app and our server is encrypted in transit, and access to 
 
 ## 10. Children
 
-Echo AI is not directed to children under 13 and we do not knowingly collect their personal data. If you believe a child has given us data, contact us and we will delete it.
+Verbo is not directed to children under 13 and we do not knowingly collect their personal data. If you believe a child has given us data, contact us and we will delete it.
 
 ***
 

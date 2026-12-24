@@ -2,22 +2,22 @@
 title: "Privacy Policy"
 app: "echo-ai"
 customSlug: "privacy-policy"
-description: "Chính sách quyền riêng tư của ứng dụng Echo AI"
+description: "Chính sách quyền riêng tư của ứng dụng Verbo"
 published: 2026-12-16
-updated: 2026-12-19
+updated: 2026-12-24
 lang: "vi"
 draft: false
 tags:
   - "privacy"
   - "policy"
 ---
-# Echo AI
+# Verbo
 
 ## Chính sách quyền riêng tư
 
-Echo AI ghi âm cuộc họp, hiển thị phụ đề trực tiếp, rồi tạo bản chép lời và ghi chú. Ứng dụng cũng chuyển các đoạn đọc chính tả ngắn thành văn bản. Chính sách này giải thích ứng dụng thu thập gì, ai xử lý, lưu trong bao lâu và cách xoá.
+Verbo ghi âm cuộc họp, hiển thị phụ đề trực tiếp, rồi tạo bản chép lời và ghi chú. Ứng dụng cũng chuyển các đoạn đọc chính tả ngắn thành văn bản. Chính sách này giải thích ứng dụng thu thập gì, ai xử lý, lưu trong bao lâu và cách xoá.
 
-**Cập nhật:** 19/12/2026
+**Cập nhật:** 24/12/2026
 **Hiệu lực:** 16/12/2026
 
 ***
@@ -29,10 +29,10 @@ Echo AI ghi âm cuộc họp, hiển thị phụ đề trực tiếp, rồi tạ
 
 ## 1. Chúng tôi là ai
 
-Echo AI ("Ứng dụng", "chúng tôi") do **Minixium** phát hành.
+Verbo ("Ứng dụng", "chúng tôi") do **Minixium** phát hành.
 Liên hệ: **ptminh.gun@gmail.com**
 
-Chính sách này áp dụng cho ứng dụng Echo AI trên iOS và Android.
+Chính sách này áp dụng cho ứng dụng Verbo trên iOS và Android.
 
 ***
 
@@ -44,7 +44,7 @@ Chính sách này áp dụng cho ứng dụng Echo AI trên iOS và Android.
 - **Đọc chính tả:** văn bản kết quả và thời lượng. Âm thanh đọc chính tả chỉ được xử lý để tạo văn bản, không lưu trên máy chủ của chúng tôi.
 - **Từ điển cá nhân và tuỳ chọn:** các từ bạn thêm, kiểu ghi chú và cài đặt ngôn ngữ.
 - **Mức sử dụng:** số phút và số lệnh AI đã dùng, để áp dụng hạn mức của gói và theo dõi chi phí.
-- **Giao dịch mua:** khi bạn đăng ký Echo AI Pro hoặc mua thêm giờ AI, chúng tôi nhận tên sản phẩm, mã giao dịch, ngày mua và ngày hết hạn, giá, loại tiền, quốc gia và việc đó có phải dùng thử hay không, kèm mã người dùng của bạn. Việc thanh toán do Apple xử lý; chúng tôi không thấy thẻ hay thông tin tài khoản Apple của bạn. Chúng tôi lưu gói đang dùng, ngày hết hạn, số giờ đã mua còn lại và các mã giao dịch.
+- **Giao dịch mua:** khi bạn đăng ký Verbo Pro hoặc mua thêm giờ AI, chúng tôi nhận tên sản phẩm, mã giao dịch, ngày mua và ngày hết hạn, giá, loại tiền, quốc gia và việc đó có phải dùng thử hay không, kèm mã người dùng của bạn. Việc thanh toán do Apple xử lý; chúng tôi không thấy thẻ hay thông tin tài khoản Apple của bạn. Chúng tôi lưu gói đang dùng, ngày hết hạn, số giờ đã mua còn lại và các mã giao dịch.
 - **Đánh giá:** đánh giá của bạn cho ghi chú, bản chép lời và các kết quả AI khác, lý do bạn chọn và góp ý bạn viết. Đánh giá được lưu cùng tài khoản và tên mô hình AI đã dùng, không chép kèm nội dung được đánh giá.
 - **Báo cáo lỗi:** dòng máy, phiên bản hệ điều hành, phiên bản ứng dụng và chi tiết kỹ thuật của lỗi. Chúng tôi không gắn email hay mã người dùng của bạn.
 - **Nhật ký máy chủ:** địa chỉ IP, thời gian, loại yêu cầu và các mã kỹ thuật như mã người dùng, để bảo mật và xử lý sự cố.
@@ -86,7 +86,7 @@ Cuộc họp thường có giọng nói và thông tin của người khác. Hã
 
 ## 6. Thời gian lưu trữ
 
-- **Âm thanh cuộc họp ở gói miễn phí:** bị xoá khỏi kho lưu trữ khoảng 30 ngày sau khi tới máy chủ. Bản chép lời và ghi chú được giữ lại. Với Echo AI Pro, âm thanh được giữ trong thời gian gói còn hiệu lực; khi gói kết thúc, quy tắc 30 ngày lại được áp dụng.
+- **Âm thanh cuộc họp ở gói miễn phí:** bị xoá khỏi kho lưu trữ khoảng 30 ngày sau khi tới máy chủ. Bản chép lời và ghi chú được giữ lại. Với Verbo Pro, âm thanh được giữ trong thời gian gói còn hiệu lực; khi gói kết thúc, quy tắc 30 ngày lại được áp dụng.
 - **Lịch sử giao dịch:** được giữ trên máy chủ của chúng tôi cho tới khi bạn xoá tài khoản. Apple và RevenueCat giữ hồ sơ giao dịch của riêng họ theo yêu cầu kế toán, thuế và chống gian lận, theo chính sách của họ.
 - **Tài khoản, bản chép lời, ghi chú, văn bản đọc chính tả và từ điển:** được giữ cho tới khi bạn xoá tài khoản. Bạn cũng có thể xoá từng bản ghi, văn bản đọc chính tả, từ trong từ điển, hoặc toàn bộ lịch sử ngay trong ứng dụng.
 - **Bản ghi chưa tải lên:** nằm trên thiết bị cho tới khi được tải lên, hoặc khi bạn xoá bản ghi hay gỡ ứng dụng.
@@ -101,7 +101,7 @@ Cuộc họp thường có giọng nói và thông tin của người khác. Hã
 
 **Trong ứng dụng:** mở **Cài đặt → Xoá tài khoản** và xác nhận bằng mật khẩu, hoặc bằng Google hay Apple nếu bạn đăng nhập theo cách đó.
 
-**Khi không còn ứng dụng:** gửi email từ địa chỉ của tài khoản tới **ptminh.gun@gmail.com** với tiêu đề "Xoá tài khoản Echo AI". Chúng tôi sẽ xác nhận qua email khi hoàn tất.
+**Khi không còn ứng dụng:** gửi email từ địa chỉ của tài khoản tới **ptminh.gun@gmail.com** với tiêu đề "Xoá tài khoản Verbo". Chúng tôi sẽ xác nhận qua email khi hoàn tất.
 
 Việc xoá tài khoản sẽ xoá thông tin đăng nhập, bản ghi, bản chép lời, ghi chú, văn bản đọc chính tả, từ điển, đánh giá và lịch sử sử dụng. Bản sao lưu và nhật ký máy chủ hết hạn theo mục 6. Bản ghi chưa từng tải lên nằm trên thiết bị của bạn; hãy gỡ ứng dụng để xoá chúng.
 
@@ -123,7 +123,7 @@ Dữ liệu giữa ứng dụng và máy chủ được mã hoá khi truyền, v
 
 ## 10. Trẻ em
 
-Echo AI không dành cho trẻ em dưới 13 tuổi và chúng tôi không cố ý thu thập dữ liệu của trẻ em. Nếu bạn cho rằng trẻ em đã cung cấp dữ liệu cho chúng tôi, hãy liên hệ để chúng tôi xoá.
+Verbo không dành cho trẻ em dưới 13 tuổi và chúng tôi không cố ý thu thập dữ liệu của trẻ em. Nếu bạn cho rằng trẻ em đã cung cấp dữ liệu cho chúng tôi, hãy liên hệ để chúng tôi xoá.
 
 ***
 
