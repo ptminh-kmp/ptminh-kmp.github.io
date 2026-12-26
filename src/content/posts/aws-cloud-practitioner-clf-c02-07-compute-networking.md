@@ -1,8 +1,9 @@
 ---
 title: "AWS CLF-C02 Part 7: Compute and Networking"
 description: "EC2, Auto Scaling, load balancers, Lambda and containers, plus VPC, Route 53, CloudFront and Transit Gateway, explained for the CLF-C02 exam."
-published: 2026-12-26T07:00:00.000Z
-pubDate: 2026-12-26T07:00:00.000Z
+published: 2027-01-07T01:00:00.000Z
+draft: true
+pubDate: 2027-01-07T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-07-compute-networking
 tags:
   - aws

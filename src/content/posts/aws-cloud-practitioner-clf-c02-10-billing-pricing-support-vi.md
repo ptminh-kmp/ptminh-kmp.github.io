@@ -1,8 +1,9 @@
 ---
 title: "AWS CLF-C02 Phần 10: Billing, Pricing và Support"
 description: "Savings Plans vs Reserved vs Spot, Free Tier mới, Cost Explorer vs Budgets và các AWS Support plan hiện tại, giải thích cho kỳ thi CLF-C02."
-published: 2026-12-26T10:00:00.000Z
-pubDate: 2026-12-26T10:00:00.000Z
+published: 2027-01-14T01:00:00.000Z
+draft: true
+pubDate: 2027-01-14T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-10-billing-pricing-support-vi
 tags:
   - aws

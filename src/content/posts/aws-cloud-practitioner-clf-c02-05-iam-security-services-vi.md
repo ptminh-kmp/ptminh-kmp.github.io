@@ -1,8 +1,9 @@
 ---
 title: "AWS CLF-C02 Phần 5: IAM và dịch vụ bảo mật"
 description: "Quy tắc cho root user, IAM user, group, role, policy, MFA, và cách phân biệt GuardDuty, Inspector, Macie, Shield, WAF cho kỳ thi CLF-C02."
-published: 2026-12-26T05:00:00.000Z
-pubDate: 2026-12-26T05:00:00.000Z
+published: 2027-01-02T01:00:00.000Z
+draft: true
+pubDate: 2027-01-02T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-05-iam-security-services-vi
 tags:
   - aws

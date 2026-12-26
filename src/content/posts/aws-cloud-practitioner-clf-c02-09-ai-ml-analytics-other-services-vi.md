@@ -1,8 +1,9 @@
 ---
 title: "AWS CLF-C02 Phần 9: AI/ML, Analytics và service khác"
 description: "SageMaker AI vs Bedrock, Athena vs Glue vs EMR, SQS vs SNS vs EventBridge: cách nhận ra từng service trong câu hỏi CLF-C02."
-published: 2026-12-26T09:00:00.000Z
-pubDate: 2026-12-26T09:00:00.000Z
+published: 2027-01-12T01:00:00.000Z
+draft: true
+pubDate: 2027-01-12T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-09-ai-ml-analytics-other-services-vi
 tags:
   - aws

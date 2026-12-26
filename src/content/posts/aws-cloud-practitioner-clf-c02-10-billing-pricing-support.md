@@ -1,8 +1,9 @@
 ---
 title: "AWS CLF-C02 Part 10: Billing, Pricing and Support"
 description: "Savings Plans vs Reserved vs Spot, the new Free Tier, Cost Explorer vs Budgets, and the current AWS Support plans, explained for the CLF-C02 exam."
-published: 2026-12-26T10:00:00.000Z
-pubDate: 2026-12-26T10:00:00.000Z
+published: 2027-01-14T01:00:00.000Z
+draft: true
+pubDate: 2027-01-14T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-10-billing-pricing-support
 tags:
   - aws

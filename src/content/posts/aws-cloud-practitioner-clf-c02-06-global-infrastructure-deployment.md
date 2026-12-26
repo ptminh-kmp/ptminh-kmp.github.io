@@ -1,8 +1,9 @@
 ---
 title: "AWS CLF-C02 Part 6: Global Infrastructure and Deployment"
 description: "Regions, Availability Zones, edge locations and Outposts, how to choose a Region, and the ways to deploy and connect to AWS for CLF-C02."
-published: 2026-12-26T06:00:00.000Z
-pubDate: 2026-12-26T06:00:00.000Z
+published: 2027-01-05T01:00:00.000Z
+draft: true
+pubDate: 2027-01-05T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-06-global-infrastructure-deployment
 tags:
   - aws

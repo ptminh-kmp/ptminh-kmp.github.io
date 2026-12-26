@@ -1,8 +1,9 @@
 ---
 title: "AWS CLF-C02 Phần 6: Hạ tầng toàn cầu và triển khai"
 description: "Region, Availability Zone, edge location, Outposts, cách chọn Region, và các cách triển khai, kết nối tới AWS cho kỳ thi CLF-C02."
-published: 2026-12-26T06:00:00.000Z
-pubDate: 2026-12-26T06:00:00.000Z
+published: 2027-01-05T01:00:00.000Z
+draft: true
+pubDate: 2027-01-05T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-06-global-infrastructure-deployment-vi
 tags:
   - aws

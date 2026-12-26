@@ -1,8 +1,9 @@
 ---
 title: "AWS CLF-C02 Phần 7: Compute và Networking"
 description: "EC2, Auto Scaling, load balancer, Lambda, container, cùng VPC, Route 53, CloudFront và Transit Gateway, giải thích cho kỳ thi CLF-C02."
-published: 2026-12-26T07:00:00.000Z
-pubDate: 2026-12-26T07:00:00.000Z
+published: 2027-01-07T01:00:00.000Z
+draft: true
+pubDate: 2027-01-07T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-07-compute-networking-vi
 tags:
   - aws

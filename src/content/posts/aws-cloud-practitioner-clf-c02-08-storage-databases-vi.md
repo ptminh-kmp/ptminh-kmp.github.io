@@ -1,8 +1,9 @@
 ---
 title: "AWS CLF-C02 Phần 8: Storage và Database"
 description: "S3 storage class, EBS, EFS, FSx, AWS Backup, cùng RDS, Aurora, DynamoDB, ElastiCache, Redshift và DMS, giải thích cho kỳ thi CLF-C02."
-published: 2026-12-26T08:00:00.000Z
-pubDate: 2026-12-26T08:00:00.000Z
+published: 2027-01-09T01:00:00.000Z
+draft: true
+pubDate: 2027-01-09T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-08-storage-databases-vi
 tags:
   - aws
