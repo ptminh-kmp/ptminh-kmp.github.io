@@ -47,3 +47,17 @@ export function url(path: string, langOverride?: string) {
     if (langOverride) lang = langOverride;
 	return joinUrl("", import.meta.env.BASE_URL, lang, path);
 }
+
+/** URL of a file from /public, which is served without a language prefix. */
+export function assetUrl(path: string) {
+	return joinUrl("", import.meta.env.BASE_URL, path);
+}
+
+/** Same page in the other language, or that language's home page if there is none. */
+export function getLangSwitchUrl(
+	alternates: { vi?: string; en?: string },
+	currentLocale?: string,
+): string {
+	const target = currentLocale === "en" ? "vi" : "en";
+	return alternates[target] || url("/", target);
+}

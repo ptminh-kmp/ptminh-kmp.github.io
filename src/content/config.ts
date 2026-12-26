@@ -36,6 +36,8 @@ const productsCollection = defineCollection({
 		demo: z.string().optional(),
 		appStoreUrl: z.string().optional().default(""),
 		playStoreUrl: z.string().optional().default(""),
+		/* Same value on the EN and VI file when their names differ */
+		translationKey: z.string().optional(),
 		category: z.string().optional(),
 		tags: z.array(z.string()).optional().default([]),
 		draft: z.boolean().optional().default(false),

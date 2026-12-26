@@ -3,11 +3,12 @@ import { getCollection, render } from "astro:content";
 import { Icon } from "astro-icon/components";
 import Markdown from "@components/misc/Markdown.astro";
 import MainGridLayout from "../../../layouts/MainGridLayout.astro";
+import { getProductAlternates } from "../../../utils/alternates";
 import I18nKey from "../../../i18n/i18nKey";
 import { i18n } from "../../../i18n/translation";
 
 export async function getStaticPaths() {
-	const products = await getCollection("products");
+	const products = await getCollection("products", ({ data }) => !data.draft);
 
 	return products.flatMap((product) => [
 		{
@@ -23,6 +24,7 @@ export async function getStaticPaths() {
 
 const { product } = Astro.props;
 const { Content } = await render(product);
+const alternates = await getProductAlternates(product.slug);
 const techStacks = Array.isArray(product.data.techStack)
 	? product.data.techStack
 	: typeof product.data.techStack === "string"
@@ -37,7 +39,7 @@ const screenshots = product.data.screenshots ?? [];
 const hasStoreLinks = Boolean(product.data.appStoreUrl || product.data.playStoreUrl);
 ---
 
-<MainGridLayout title={product.data.title} description={product.data.description}>
+<MainGridLayout title={product.data.title} description={product.data.description} alternates={alternates} ogImage={`/og/products/${product.slug}.png`}>
 	<article class:list={["w-full", hasStoreLinks && "pb-20 md:pb-0"]} data-pagefind-body>
 		<!-- Hero -->
 		<div class="card-base rounded-[var(--radius-large)] overflow-hidden mb-6">

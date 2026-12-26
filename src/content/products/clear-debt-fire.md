@@ -19,6 +19,7 @@ tags:
   - trả nợ
   - mobile app
 lang: vi
+translationKey: cleardebt-firepath
 draft: false
 ---
 

@@ -19,6 +19,7 @@ tags:
   - debt payoff
   - mobile app
 lang: en
+translationKey: cleardebt-firepath
 draft: false
 ---
 

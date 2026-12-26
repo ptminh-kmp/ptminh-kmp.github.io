@@ -5,7 +5,7 @@ published: 2024-04-10
 description: Các khối mã trông như thế nào trong Markdown sử dụng Expressive Code.
 tags: [Markdown, Blogging, Demo]
 category: Examples
-draft: false
+draft: true
 ---
 
 Ở đây, chúng ta sẽ khám phá cách các khối mã hiển thị bằng [Expressive Code](https://expressive-code.com/). Các ví dụ được cung cấp dựa trên tài liệu chính thức, bạn có thể tham khảo để biết thêm chi tiết.

@@ -1,106 +1,60 @@
 ---
 interface Props {
-  slot?: string;
-  className?: string;
-  format?: "auto" | "fluid" | "rectangle" | "vertical" | "horizontal";
-  layout?: "in-article" | "display";
-  responsive?: boolean;
-  label?: string;
+	slot: string;
+	className?: string;
+	format?: "auto" | "fluid" | "rectangle" | "vertical" | "horizontal";
+	/** Only for in-article units; leave out for display units. */
+	layout?: "in-article";
+	responsive?: boolean;
 }
 
 const {
-  slot = "",
-  className = "",
-  format = "auto",
-  layout = "in-article",
-  responsive = true,
-  label = "",
+	slot,
+	className,
+	format = "auto",
+	layout,
+	responsive = true,
 } = Astro.props;
 
 const adClient = "ca-pub-1433382321558923";
-
-// Generate a unique ID for this ad instance
-const adId = `adsense-${Math.random().toString(36).substr(2, 9)}`;
 ---
 
-<!-- Google AdSense Ad Unit -->
-<div id="${adId}" class="adsense-container ${className}">
+<div class:list={["adsense-container", className]}>
     <ins class="adsbygoogle"
          style="display:block"
-         data-ad-client="${adClient}"
-         data-ad-slot="${slot}"
-         data-ad-format="${format}"
-         data-ad-layout="${layout}"
-         data-full-width-responsive="${responsive.toString()}">
+         data-ad-client={adClient}
+         data-ad-slot={slot}
+         data-ad-format={format}
+         data-ad-layout={layout}
+         data-full-width-responsive={responsive ? "true" : "false"}>
     </ins>
 </div>
 
-<script is:inline>
-// Store ad initialization state to prevent duplicate loads
-window._adsenseInitialized = window._adsenseInitialized || new Set();
-
-function initializeAdSense() {
-    const adElement = document.getElementById('${adId}');
-    if (!adElement) return;
-    
-    // Check if this specific ad has already been initialized
-    if (window._adsenseInitialized.has('${adId}')) {
-        return;
-    }
-    
-    const insElement = adElement.querySelector('ins.adsbygoogle');
-    if (!insElement) return;
-    
-    // Check if ad already has content (already loaded)
-    if (insElement.innerHTML.trim() !== '') {
-        window._adsenseInitialized.add('${adId}');
-        return;
-    }
-    
-    try {
-        (adsbygoogle = window.adsbygoogle || []).push({});
-        window._adsenseInitialized.add('${adId}');
-    } catch (e) {
-        console.error('AdSense error:', e);
-    }
+<script>
+// Request one ad for every unit that has not been requested yet. Swup swaps the
+// page content without a reload, so this runs again after each navigation.
+function requestAds() {
+	const units = document.querySelectorAll<HTMLElement>(
+		"ins.adsbygoogle[data-ad-slot]:not([data-ad-requested])",
+	);
+	for (const unit of units) {
+		unit.dataset.adRequested = "true";
+		try {
+			const w = window as unknown as { adsbygoogle: unknown[] };
+			w.adsbygoogle = w.adsbygoogle || [];
+			w.adsbygoogle.push({});
+		} catch (e) {
+			console.error("AdSense error:", e);
+		}
+	}
 }
 
-// Initial load
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initializeAdSense);
+requestAds();
+
+const setup = () => window.swup.hooks.on("page:view", requestAds);
+if (window?.swup?.hooks) {
+	setup();
 } else {
-    initializeAdSense();
+	document.addEventListener("swup:enable", setup);
 }
-
-// Handle Swup page transitions
-if (typeof window.swup !== 'undefined') {
-    window.swup.on('contentReplaced', () => {
-        // Reset initialization for new page
-        window._adsenseInitialized.clear();
-        // Re-initialize ads after a short delay
-        setTimeout(initializeAdSense, 100);
-    });
-}
-
-// Handle ad blocker detection
-setTimeout(() => {
-    const adElement = document.getElementById('${adId}');
-    if (adElement) {
-        const insElement = adElement.querySelector('ins.adsbygoogle');
-        if (insElement && insElement.offsetHeight === 0 && insElement.offsetWidth === 0) {
-            // Ad might be blocked, show fallback message
-            const fallback = document.createElement('div');
-            fallback.className = 'ad-fallback text-center p-4 bg-gray-100 dark:bg-gray-800 rounded-lg';
-            fallback.innerHTML = `
-                <p class="text-sm text-gray-600 dark:text-gray-400">
-                    ${label || 'Advertisement'}
-                </p>
-                <p class="text-xs text-gray-500 dark:text-gray-500 mt-1">
-                    Consider supporting by disabling ad blocker
-                </p>
-            `;
-            adElement.appendChild(fallback);
-        }
-    }
-}, 1000);
 </script>

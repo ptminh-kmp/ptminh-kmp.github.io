@@ -3,7 +3,7 @@ import I18nKey from "@i18n/i18nKey";
 import { i18n } from "@i18n/translation";
 import { getCategoryUrl } from "@utils/url-utils";
 
-function getPostLang(post: any): string {
+export function getPostLang(post: any): string {
     if (post.data.lang) return post.data.lang;
     const firstSegment = post.id.split('/')[0];
     if (firstSegment === 'en' || firstSegment === 'vi') return firstSegment;

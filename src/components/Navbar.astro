@@ -5,7 +5,7 @@ import { Icon } from "astro-icon/components";
 import { navBarConfig, siteConfig } from "../config";
 import { LinkPresets } from "../constants/link-presets";
 import { LinkPreset, type NavBarLink } from "../types/config";
-import { url } from "../utils/url-utils";
+import { assetUrl, getLangSwitchUrl, url } from "../utils/url-utils";
 import LightDarkSwitch from "./LightDarkSwitch.svelte";
 import Search from "./Search.svelte";
 import DisplaySettings from "./widget/DisplaySettings.svelte";
@@ -60,7 +60,7 @@ let links: NavBarLink[] = navBarConfig.links.map(
                     </button>
             )}
             <LightDarkSwitch client:only="svelte"></LightDarkSwitch>
-            <a data-no-swup href={`/${Astro.currentLocale === 'vi' ? 'en' : 'vi'}${Astro.url.pathname.replace(/^\/(vi|en)/, '')}`} aria-label="Language Mode" class="btn-plain scale-animation rounded-lg h-11 w-11 active:scale-90 flex items-center justify-center">
+            <a data-no-swup id="lang-switch" href={getLangSwitchUrl(Astro.props.alternates ?? {}, Astro.currentLocale)} aria-label="Language Mode" class="btn-plain scale-animation rounded-lg h-11 w-11 active:scale-90 flex items-center justify-center">
                 <div class="font-bold text-[1rem]">{Astro.currentLocale === 'vi' ? 'EN' : 'VI'}</div>
             </a>
             <button aria-label="Menu" name="Nav Menu" class="btn-plain scale-animation rounded-lg w-11 h-11 active:scale-90 md:!hidden" id="nav-menu-switch">
@@ -113,9 +113,21 @@ function loadButtonScript() {
 }
 
 loadButtonScript();
+
+// The navbar stays in place during Swup navigation, so refresh the language link
+function updateLangSwitch() {
+    const target = document.getElementById("content-wrapper")?.dataset.langSwitch;
+    if (target) document.getElementById("lang-switch")?.setAttribute("href", target);
+}
+const setupLangSwitch = () => window.swup.hooks.on("page:view", updateLangSwitch);
+if (window?.swup?.hooks) {
+    setupLangSwitch();
+} else {
+    document.addEventListener("swup:enable", setupLangSwitch);
+}
 </script>
 
-{import.meta.env.PROD && <script is:inline define:vars={{scriptUrl: url('/pagefind/pagefind.js')}}>
+{import.meta.env.PROD && <script is:inline define:vars={{scriptUrl: assetUrl('/pagefind/pagefind.js')}}>
 async function loadPagefind() {
     try {
         const response = await fetch(scriptUrl, { method: 'HEAD' });

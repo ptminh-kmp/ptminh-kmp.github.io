@@ -5,7 +5,7 @@ published: 2023-08-01
 description: Bài viết này hướng dẫn cách nhúng video vào bài viết blog.
 tags: [Example, Video]
 category: Examples
-draft: false
+draft: true
 ---
 
 Chỉ cần sao chép mã nhúng từ YouTube hoặc các nền tảng khác và dán vào file markdown.

@@ -4,7 +4,6 @@ import "@fontsource/roboto/500.css";
 import "@fontsource/roboto/700.css";
 
 import ConfigCarrier from "@components/ConfigCarrier.astro";
-import AdSense from "@components/AdSense.astro";
 import { profileConfig, siteConfig } from "@/config";
 import {
 	AUTO_MODE,
@@ -18,7 +17,8 @@ import {
 } from "../constants/constants";
 import { defaultFavicons } from "../constants/icon";
 import type { Favicon } from "../types/config";
-import { pathsEqual, url } from "../utils/url-utils";
+import type { Alternates } from "../utils/alternates";
+import { assetUrl, pathsEqual, url } from "../utils/url-utils";
 import "katex/dist/katex.css";
 
 interface Props {
@@ -28,9 +28,11 @@ interface Props {
 	lang?: string;
 	setOGTypeArticle?: boolean;
 	canonicalUrl?: string;
+	alternates?: Alternates;
+	ogImage?: string;
 }
 
-let { title, banner, description, lang, setOGTypeArticle, canonicalUrl } = Astro.props;
+let { title, banner, description, lang, setOGTypeArticle, canonicalUrl, alternates = {}, ogImage = "/og/default.png" } = Astro.props;
 
 // apply a class to the body element to decide the height of the banner, only used for initial page load
 // Swup can update the body for each page visit, but it's after the page transition, causing a delay for banner height change
@@ -75,6 +77,18 @@ const bannerOffset =
 const canonicalURL = canonicalUrl
 	? new URL(canonicalUrl, Astro.site)
 	: new URL(Astro.url.pathname, Astro.site);
+const ogImageURL = new URL(assetUrl(ogImage), Astro.site);
+// hreflang is only valid on a page that is itself one of the listed versions
+const hreflangs =
+	alternates.vi &&
+	alternates.en &&
+	[alternates.vi, alternates.en].includes(canonicalURL.pathname)
+		? [
+				["vi", alternates.vi],
+				["en", alternates.en],
+				["x-default", alternates.vi],
+			]
+		: [];
 ---
 
 <!DOCTYPE html>
@@ -99,10 +113,15 @@ const canonicalURL = canonicalUrl
         <meta property="og:type" content="website" />
         )}
 
+		<meta property="og:image" content={ogImageURL}>
+		<meta property="og:image:width" content="1200">
+		<meta property="og:image:height" content="630">
+
 		<meta name="twitter:card" content="summary_large_image">
 		<meta property="twitter:url" content={Astro.url}>
 		<meta name="twitter:title" content={pageTitle}>
 		<meta name="twitter:description" content={description || pageTitle}>
+		<meta name="twitter:image" content={ogImageURL}>
 
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
@@ -110,7 +129,7 @@ const canonicalURL = canonicalUrl
 
 		{favicons.map(favicon => (
 			<link rel="icon"
-				  href={favicon.src.startsWith('/') ? url(favicon.src) : favicon.src}
+				  href={favicon.src.startsWith('/') ? assetUrl(favicon.src) : favicon.src}
 				  sizes={favicon.sizes}
 				  media={favicon.theme && `(prefers-color-scheme: ${favicon.theme})`}
 			/>
@@ -164,9 +183,9 @@ const canonicalURL = canonicalUrl
 
 		gtag('config', 'G-FJZL6TB7JM');
 		</script>
-		<link rel="alternate" hreflang="vi" href="https://minixium.com/vi/" />
-		<link rel="alternate" hreflang="en" href="https://minixium.com/en/" />
-		<link rel="alternate" hreflang="x-default" href="https://minixium.com/" />
+		{hreflangs.map(([hreflang, href]) => (
+			<link rel="alternate" hreflang={hreflang} href={new URL(href, Astro.site)} />
+		))}
 	</head>
 	<body class=" min-h-screen transition " class:list={[{"lg:is-home": isHomePage, "enable-banner": enableBanner}]}
 		  data-overlayscrollbars-initialize
@@ -176,18 +195,6 @@ const canonicalURL = canonicalUrl
 
 		<!-- increase the page height during page transition to prevent the scrolling animation from jumping -->
 		<div id="page-height-extend" class="hidden h-[300vh]"></div>
-
-		<!-- Mobile sticky AdSense ad - bottom of screen on mobile devices -->
-		<div class="adsense-mobile-sticky md:hidden">
-			<AdSense 
-				slot="8792074484" 
-				className="fixed bottom-0 left-0 right-0 z-50 bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800"
-				format="anchor"
-				layout="display"
-				responsive={true}
-				label="Advertisement"
-			/>
-		</div>
 	</body>
 </html>
 
