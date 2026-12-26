@@ -1,0 +1,14 @@
+---
+import InfoPage from "@components/InfoPage.astro";
+
+export function getStaticPaths() {
+	return [{ params: { lang: "en" } }, { params: { lang: "vi" } }];
+}
+
+const isVi = Astro.params.lang === "vi";
+---
+<InfoPage
+	name="privacy"
+	title={isVi ? "Chính sách quyền riêng tư" : "Privacy Policy"}
+	description={isVi ? "Website minixium.com dùng cookie, Google Analytics và Google AdSense như thế nào." : "How minixium.com uses cookies, Google Analytics and Google AdSense."}
+/>

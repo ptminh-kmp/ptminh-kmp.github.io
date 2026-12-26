@@ -1,0 +1,42 @@
+---
+import { getSortedPosts } from "@utils/content-utils";
+import { getRelatedPosts, getSeriesPosts } from "@utils/related-posts";
+import { getPostUrlBySlug } from "@utils/url-utils";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+	entry: CollectionEntry<"posts">;
+}
+
+const { entry } = Astro.props;
+const lang = Astro.currentLocale === "en" ? "en" : "vi";
+const posts = await getSortedPosts(lang);
+const series = getSeriesPosts(entry, posts);
+const related = getRelatedPosts(entry, posts);
+const headingClass = "text-lg font-bold text-black/90 dark:text-white/90 mb-3";
+const linkClass = "text-[var(--primary)] font-medium hover:underline";
+---
+{series.length > 1 && (
+    <nav class="mb-6" aria-label={entry.data.series?.name} data-pagefind-ignore>
+        <h2 class={headingClass}>Series: {entry.data.series?.name}</h2>
+        <ol class="list-decimal pl-5 space-y-2 text-black/75 dark:text-white/75">
+            {series.map((post) => (
+                <li>
+                    {post.slug === entry.slug
+                        ? <span aria-current="page" class="font-bold">{post.data.title}</span>
+                        : <a class={linkClass} href={getPostUrlBySlug(post.slug, lang)}>{post.data.title}</a>}
+                </li>
+            ))}
+        </ol>
+    </nav>
+)}
+{related.length > 0 && (
+    <section class="mb-6" data-pagefind-ignore>
+        <h2 class={headingClass}>{lang === "vi" ? "Bài liên quan" : "Related posts"}</h2>
+        <ul class="list-disc pl-5 space-y-2 text-black/75 dark:text-white/75">
+            {related.map((post) => (
+                <li><a class={linkClass} href={getPostUrlBySlug(post.slug, lang)}>{post.data.title}</a></li>
+            ))}
+        </ul>
+    </section>
+)}

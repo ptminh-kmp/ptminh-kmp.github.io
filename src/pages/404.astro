@@ -1,0 +1,18 @@
+---
+import MainGridLayout from "../layouts/MainGridLayout.astro";
+
+const linkClass = "btn-card px-5 py-2 rounded-lg text-[var(--primary)] font-bold";
+---
+<MainGridLayout title="404" description="Không tìm thấy trang / Page not found" lang="vi" noindex showAds={false}
+                alternates={{ vi: "/vi/", en: "/en/" }}>
+    <div class="card-base px-6 py-16 mb-4 text-center text-black/75 dark:text-white/75">
+        <p class="text-6xl font-bold text-[var(--primary)] mb-4">404</p>
+        <h1 class="text-2xl font-bold mb-2">Không tìm thấy trang</h1>
+        <p class="mb-8" lang="en">Page not found</p>
+        <div class="flex flex-wrap justify-center gap-3">
+            <a class={linkClass} href="/vi/">Trang chủ</a>
+            <a class={linkClass} href="/vi/archive/">Kho bài</a>
+            <a class={linkClass} href="/en/" lang="en">English home</a>
+        </div>
+    </div>
+</MainGridLayout>

@@ -27,6 +27,9 @@ interface Props {
 	headings?: MarkdownHeading[];
 	alternates?: Alternates;
 	ogImage?: string;
+	noindex?: boolean;
+	/** Set to false on legal and support pages */
+	showAds?: boolean;
 }
 
 const {
@@ -39,6 +42,8 @@ const {
 	headings = [],
 	alternates = {},
 	ogImage,
+	noindex,
+	showAds = true,
 } = Astro.props;
 const hasBannerCredit =
 	siteConfig.banner.enable && siteConfig.banner.credit.enable;
@@ -49,7 +54,7 @@ const mainPanelTop = siteConfig.banner.enable
 	: "5.5rem";
 ---
 
-<Layout title={title} banner={banner} description={description} lang={lang} setOGTypeArticle={setOGTypeArticle} canonicalUrl={canonicalUrl} alternates={alternates} ogImage={ogImage}>
+<Layout title={title} banner={banner} description={description} lang={lang} setOGTypeArticle={setOGTypeArticle} canonicalUrl={canonicalUrl} alternates={alternates} ogImage={ogImage} noindex={noindex} showAds={showAds}>
 
 <!-- Navbar -->
 <slot slot="head" name="head"></slot>
@@ -88,7 +93,7 @@ const mainPanelTop = siteConfig.banner.enable
             </a>}
 
 
-            <SideBar class="mb-4 row-start-2 row-end-3 col-span-2 lg:row-start-1 lg:row-end-2 lg:col-span-1 lg:max-w-[17.5rem] onload-animation" headings={headings}></SideBar>
+            <SideBar class="mb-4 row-start-2 row-end-3 col-span-2 lg:row-start-1 lg:row-end-2 lg:col-span-1 lg:max-w-[17.5rem] onload-animation" headings={headings} showAds={showAds}></SideBar>
 
             <main id="swup-container" class="transition-swup-fade col-span-2 lg:col-span-1 overflow-hidden">
                 <div id="content-wrapper" class="onload-animation" data-lang-switch={getLangSwitchUrl(alternates, Astro.currentLocale)}>
