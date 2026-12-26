@@ -20,9 +20,22 @@ export async function getStaticPaths() {
 
 const { article } = Astro.props;
 const { Content } = await render(article);
+
+// The EN and VI versions share the same app and slug
+const articlePath = (a: typeof article) =>
+	`${a.data.app}/${a.data.customSlug || a.id}`;
+const versions = (await getCollection("appArticles")).filter(
+	(a) => articlePath(a) === articlePath(article),
+);
+const alternates = Object.fromEntries(
+	versions.map((a) => {
+		const lang = a.data.lang || "en";
+		return [lang, `/${lang}/${articlePath(a)}/`];
+	}),
+);
 ---
 
-<MainGridLayout title={article.data.title} description={article.data.description}>
+<MainGridLayout title={article.data.title} description={article.data.description} alternates={alternates}>
 	<article class="w-full">
 		{article.data.image && (
 			<div class="w-full h-96 rounded-[var(--radius-large)] overflow-hidden mb-8">

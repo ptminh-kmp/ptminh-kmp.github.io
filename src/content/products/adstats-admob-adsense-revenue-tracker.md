@@ -30,6 +30,7 @@ tags:
   - mobile app
   - google ads
 lang: en
+translationKey: adstats
 draft: false
 ---
 

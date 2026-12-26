@@ -17,7 +17,7 @@ const allPosts = await getSortedPostsList(lang);
 const sortedPostsList = allPosts;
 ---
 
-<MainGridLayout title={i18n(I18nKey.archive, Astro.currentLocale)}>
+<MainGridLayout alternates={{ vi: "/vi/archive/", en: "/en/archive/" }} title={i18n(I18nKey.archive, Astro.currentLocale)}>
     <ArchivePanel sortedPosts={sortedPostsList} client:only="svelte"></ArchivePanel>
 </MainGridLayout>
 

@@ -5,7 +5,7 @@ published: 2023-10-01
 description: Một ví dụ đơn giản về bài đăng blog Markdown.
 tags: [Markdown, Blogging, Demo]
 category: Examples
-draft: false
+draft: true
 ---
 
 # Tiêu đề h1
