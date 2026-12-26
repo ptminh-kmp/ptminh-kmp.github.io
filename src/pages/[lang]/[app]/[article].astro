@@ -35,7 +35,7 @@ const alternates = Object.fromEntries(
 );
 ---
 
-<MainGridLayout title={article.data.title} description={article.data.description} alternates={alternates}>
+<MainGridLayout title={article.data.title} description={article.data.description} alternates={alternates} showAds={false}>
 	<article class="w-full">
 		{article.data.image && (
 			<div class="w-full h-96 rounded-[var(--radius-large)] overflow-hidden mb-8">

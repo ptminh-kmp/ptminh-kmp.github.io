@@ -30,9 +30,11 @@ interface Props {
 	canonicalUrl?: string;
 	alternates?: Alternates;
 	ogImage?: string;
+	noindex?: boolean;
+	showAds?: boolean;
 }
 
-let { title, banner, description, lang, setOGTypeArticle, canonicalUrl, alternates = {}, ogImage = "/og/default.png" } = Astro.props;
+let { title, banner, description, lang, setOGTypeArticle, canonicalUrl, alternates = {}, ogImage = "/og/default.png", noindex = false, showAds = true } = Astro.props;
 
 // apply a class to the body element to decide the height of the banner, only used for initial page load
 // Swup can update the body for each page visit, but it's after the page transition, causing a delay for banner height change
@@ -125,7 +127,7 @@ const hreflangs =
 
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<link rel="canonical" href={canonicalURL} />
+		{noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonicalURL} />}
 
 		{favicons.map(favicon => (
 			<link rel="icon"
@@ -172,8 +174,8 @@ const hreflangs =
 		<slot name="head"></slot>
 
 		<link rel="alternate" type="application/rss+xml" title={profileConfig.name} href={`${Astro.site}rss.xml`}/>
-		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1433382321558923"
-     crossorigin="anonymous"></script>
+		{showAds && <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1433382321558923"
+     crossorigin="anonymous"></script>}
 	 	<!-- Google tag (gtag.js) -->
 		<script async src="https://www.googletagmanager.com/gtag/js?id=G-FJZL6TB7JM"></script>
 		<script>
@@ -189,6 +191,7 @@ const hreflangs =
 	</head>
 	<body class=" min-h-screen transition " class:list={[{"lg:is-home": isHomePage, "enable-banner": enableBanner}]}
 		  data-overlayscrollbars-initialize
+		  data-no-swup={showAds ? undefined : ""}
 	>
 		<ConfigCarrier></ConfigCarrier>
 		<slot />

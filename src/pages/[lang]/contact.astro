@@ -1,0 +1,14 @@
+---
+import InfoPage from "@components/InfoPage.astro";
+
+export function getStaticPaths() {
+	return [{ params: { lang: "en" } }, { params: { lang: "vi" } }];
+}
+
+const isVi = Astro.params.lang === "vi";
+---
+<InfoPage
+	name="contact"
+	title={isVi ? "Liên hệ" : "Contact"}
+	description={isVi ? "Cách liên hệ với tác giả Minixium Blog và nhận hỗ trợ cho các ứng dụng." : "How to reach the author of Minixium Blog and get support for the apps."}
+/>
