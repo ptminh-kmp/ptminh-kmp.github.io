@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Phần 8: Dịch vụ Storage và Database"
-description: "S3 và các storage class, lifecycle rule, EBS, EFS, FSx, Storage Gateway và AWS Backup, cùng RDS, Aurora, DynamoDB, ElastiCache, Redshift, DocumentDB, Neptune và DMS, giải thích cho kỳ thi CLF-C02."
-published: 2026-12-26
-pubDate: 2026-12-26T16:00:00.000Z
+title: "AWS CLF-C02 Phần 8: Storage và Database"
+description: "S3 storage class, EBS, EFS, FSx, AWS Backup, cùng RDS, Aurora, DynamoDB, ElastiCache, Redshift và DMS, giải thích cho kỳ thi CLF-C02."
+published: 2026-12-26T08:00:00.000Z
+pubDate: 2026-12-26T08:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-08-storage-databases-vi
 tags:
   - aws
@@ -40,7 +40,7 @@ Trước khi đi vào dịch vụ, hãy nắm ba loại storage. Phần lớn c�
 **Amazon Simple Storage Service (S3)** là object storage với dung lượng gần như không giới hạn.
 
 - Dữ liệu lưu dưới dạng **object** trong **bucket**. Mỗi bucket nằm ở một Region bạn chọn.
-- Một object có thể lớn tới **5 TB**.
+- Một object có thể lớn tới **50 TB** (tăng từ 5 TB vào tháng 12/2025, tài liệu ôn thi cũ vẫn ghi 5 TB).
 - S3 được thiết kế cho **độ bền 99.999999999% (11 số 9)**.
 - Object mới được **mã hóa mặc định** bằng server-side encryption (SSE-S3). Bạn có thể chọn dùng key của AWS KMS thay thế.
 - **S3 Block Public Access** giúp tránh vô tình để lộ bucket ra ngoài.
@@ -253,6 +253,13 @@ Phát hiện gian lận là một ví dụ hay từ ngành ngân hàng. Tìm ra 
 - C. Amazon S3 Transfer Acceleration
 - D. Amazon ElastiCache
 
+**7.** Những dịch vụ AWS nào sau đây cung cấp file storage dùng chung? (Chọn HAI.)
+- A. Amazon EFS
+- B. Amazon EBS
+- C. Amazon FSx
+- D. Amazon DynamoDB
+- E. EC2 instance store
+
 <details>
 <summary>Đáp án</summary>
 
@@ -262,6 +269,7 @@ Phát hiện gian lận là một ví dụ hay từ ngành ngân hàng. Tìm ra 
 4. **C.** DynamoDB là serverless, key-value và document, với hiệu năng vài mili giây.
 5. **B.** Tape Gateway giả lập thư viện tape ảo cho phần mềm backup hiện có và lưu tape trong S3.
 6. **A.** Khác engine nghĩa là migration heterogeneous: chuyển đổi schema, rồi dùng DMS chuyển dữ liệu trong khi nguồn vẫn chạy.
+7. **A và C.** EFS và FSx là file system được quản lý. EBS và instance store là block storage, còn DynamoDB là database NoSQL.
 
 </details>
 

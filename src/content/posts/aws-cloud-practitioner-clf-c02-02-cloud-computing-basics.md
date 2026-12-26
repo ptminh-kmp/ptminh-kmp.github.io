@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Part 2: What Is Cloud Computing? Benefits, Service and Deployment Models"
-description: "From racking servers to renting them by the second: the six advantages of cloud, IaaS vs PaaS vs SaaS, and cloud vs hybrid vs on-premises, explained for the CLF-C02 exam."
-published: 2026-12-26
-pubDate: 2026-12-26T10:00:00.000Z
+title: "AWS CLF-C02 Part 2: Cloud Computing Basics"
+description: "The six advantages of cloud, IaaS vs PaaS vs SaaS, and cloud vs hybrid vs on-premises, explained in plain words for the CLF-C02 exam."
+published: 2026-12-26T02:00:00.000Z
+pubDate: 2026-12-26T02:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-02-cloud-computing-basics
 tags:
   - aws

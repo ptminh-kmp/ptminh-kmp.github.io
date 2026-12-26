@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Phần 9: AI/ML, Analytics và các nhóm service khác"
-description: "SageMaker AI vs Bedrock, các AI service dùng ngay, Athena vs Glue vs EMR vs Kinesis, SQS vs SNS vs EventBridge, CloudWatch, developer tools, WorkSpaces và IoT: cách nhận ra từng service trong câu hỏi CLF-C02."
-published: 2026-12-26
-pubDate: 2026-12-26T17:00:00.000Z
+title: "AWS CLF-C02 Phần 9: AI/ML, Analytics và service khác"
+description: "SageMaker AI vs Bedrock, Athena vs Glue vs EMR, SQS vs SNS vs EventBridge: cách nhận ra từng service trong câu hỏi CLF-C02."
+published: 2026-12-26T09:00:00.000Z
+pubDate: 2026-12-26T09:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-09-ai-ml-analytics-other-services-vi
 tags:
   - aws
@@ -224,15 +224,23 @@ Từ khóa: "hàng tỷ thiết bị", "dữ liệu cảm biến", "xử lý d�
 - C. Amazon Connect
 - D. AWS CloudShell
 
+**7.** Một team muốn chuyển ghi âm cuộc gọi hỗ trợ thành text rồi đo sentiment của khách hàng, không train model nào. Nên dùng những service nào? (Chọn HAI.)
+- A. Amazon Polly
+- B. Amazon Transcribe
+- C. Amazon Rekognition
+- D. Amazon Comprehend
+- E. Amazon SageMaker AI
+
 <details>
 <summary>Đáp án</summary>
 
 1. **B.** Bedrock cho truy cập foundation model qua API, không phải quản lý hạ tầng. SageMaker AI dành cho việc tự xây và train model.
 2. **C.** Textract trích xuất text, form và bảng từ tài liệu scan. Rekognition phân tích ảnh để tìm vật thể và khuôn mặt, không đọc các trường của tài liệu.
-3. **B.** Athena là SQL serverless chạy thẳng trên S3. EMR và Redshift cần cluster, còn Glue dùng cho ETL và catalog.
+3. **B.** Athena là SQL serverless chạy thẳng trên S3. EMR dành cho xử lý big data với Spark/Hadoop, Redshift là data warehouse, còn Glue dùng cho ETL và catalog.
 4. **B.** SQS queue giữ message để consumer xử lý theo tốc độ của mình. Đó là decoupling.
 5. **A.** SNS đẩy một message tới nhiều subscriber, gồm email, Lambda và SQS.
 6. **A.** WorkSpaces là service virtual desktop được quản lý.
+7. **B và D.** Transcribe chuyển giọng nói thành text, còn Comprehend nhận diện sentiment trong text đó. Polly làm ngược lại, từ text thành giọng nói.
 
 </details>
 

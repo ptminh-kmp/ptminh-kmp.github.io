@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Phần 1: Tổng quan kỳ thi và lộ trình ôn 4 tuần"
+title: "AWS CLF-C02 Phần 1: Tổng quan kỳ thi và lộ trình 4 tuần"
 description: "Kỳ thi CLF-C02 kiểm tra những gì, chấm điểm ra sao, và lộ trình 4 tuần để đi từ con số 0 đến sẵn sàng thi. Bài mở đầu series 10 phần."
-published: 2026-12-26
-pubDate: 2026-12-26T09:00:00.000Z
+published: 2026-12-26T01:00:00.000Z
+pubDate: 2026-12-26T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-01-exam-overview-vi
 tags:
   - aws

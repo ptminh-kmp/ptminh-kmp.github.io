@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Phần 3: Well-Architected Framework, chiến lược migration và kinh tế cloud"
-description: "Sáu trụ cột Well-Architected, AWS Cloud Adoption Framework, 7 Rs của migration, các công cụ chuyển server và dữ liệu, và kinh tế cloud thực sự vận hành ra sao (TCO, chi phí cố định vs biến đổi, BYOL, rightsizing)."
-published: 2026-12-26
-pubDate: 2026-12-26T11:00:00.000Z
+title: "AWS CLF-C02 Phần 3: Well-Architected, migration, kinh tế cloud"
+description: "Sáu trụ cột Well-Architected, AWS CAF, 7 Rs của migration và kinh tế cloud (TCO, BYOL, rightsizing) cho kỳ thi CLF-C02."
+published: 2026-12-26T03:00:00.000Z
+pubDate: 2026-12-26T03:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-03-well-architected-migration-economics-vi
 tags:
   - aws

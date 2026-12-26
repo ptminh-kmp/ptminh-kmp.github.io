@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Part 3: Well-Architected Framework, Migration Strategies and Cloud Economics"
-description: "The six Well-Architected pillars, the AWS Cloud Adoption Framework, the 7 Rs of migration, the tools that move servers and data, and how cloud economics really works (TCO, fixed vs variable cost, BYOL, rightsizing)."
-published: 2026-12-26
-pubDate: 2026-12-26T11:00:00.000Z
+title: "AWS CLF-C02 Part 3: Well-Architected, Migration, Economics"
+description: "The six Well-Architected pillars, AWS CAF, the 7 Rs of migration, and cloud economics (TCO, BYOL, rightsizing) for the CLF-C02 exam."
+published: 2026-12-26T03:00:00.000Z
+pubDate: 2026-12-26T03:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-03-well-architected-migration-economics
 tags:
   - aws

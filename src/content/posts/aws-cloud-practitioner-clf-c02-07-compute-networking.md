@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Part 7: Compute and Networking Services"
-description: "EC2 instance families, Auto Scaling, load balancers, Lambda, containers, Beanstalk and Lightsail, plus VPC basics, Route 53, CloudFront, Global Accelerator and Transit Gateway, explained for the CLF-C02 exam."
-published: 2026-12-26
-pubDate: 2026-12-26T15:00:00.000Z
+title: "AWS CLF-C02 Part 7: Compute and Networking"
+description: "EC2, Auto Scaling, load balancers, Lambda and containers, plus VPC, Route 53, CloudFront and Transit Gateway, explained for the CLF-C02 exam."
+published: 2026-12-26T07:00:00.000Z
+pubDate: 2026-12-26T07:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-07-compute-networking
 tags:
   - aws

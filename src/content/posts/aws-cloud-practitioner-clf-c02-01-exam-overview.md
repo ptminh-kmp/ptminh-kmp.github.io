@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Part 1: Exam Overview and a 4-Week Study Plan"
-description: "What the CLF-C02 exam actually tests, how it is scored, and a practical 4-week plan to go from zero to exam-ready. The kickoff of a 10-part study series."
-published: 2026-12-26
-pubDate: 2026-12-26T09:00:00.000Z
+title: "AWS CLF-C02 Part 1: Exam Overview and 4-Week Study Plan"
+description: "What the CLF-C02 exam tests, how it is scored, and a practical 4-week plan to go from zero to exam-ready. Part 1 of a 10-part series."
+published: 2026-12-26T01:00:00.000Z
+pubDate: 2026-12-26T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-01-exam-overview
 tags:
   - aws

@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Phần 2: Cloud computing là gì? Lợi ích, mô hình dịch vụ và mô hình triển khai"
+title: "AWS CLF-C02 Phần 2: Cloud computing cơ bản"
 description: "Từ tự mua server đến thuê theo giây: sáu lợi ích của cloud, IaaS vs PaaS vs SaaS, và cloud vs hybrid vs on-premises, giải thích cho kỳ thi CLF-C02."
-published: 2026-12-26
-pubDate: 2026-12-26T10:00:00.000Z
+published: 2026-12-26T02:00:00.000Z
+pubDate: 2026-12-26T02:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-02-cloud-computing-basics-vi
 tags:
   - aws

@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Phần 10: Billing, Pricing và Support"
-description: "On-Demand vs Savings Plans vs Reserved Instances vs Spot, Free Tier mới, Cost Explorer vs Budgets vs Pricing Calculator, consolidated billing, các AWS Support plan hiện tại và nơi tìm trợ giúp, giải thích cho kỳ thi CLF-C02."
-published: 2026-12-26
-pubDate: 2026-12-26T18:00:00.000Z
+title: "AWS CLF-C02 Phần 10: Billing, Pricing và Support"
+description: "Savings Plans vs Reserved vs Spot, Free Tier mới, Cost Explorer vs Budgets và các AWS Support plan hiện tại, giải thích cho kỳ thi CLF-C02."
+published: 2026-12-26T10:00:00.000Z
+pubDate: 2026-12-26T10:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-10-billing-pricing-support-vi
 tags:
   - aws
@@ -149,7 +149,7 @@ Cần nhớ:
 - **TAM riêng** = Enterprise Support trở lên. Enterprise Support còn bao gồm AWS Security Incident Response.
 - **Unified Operations** dành cho workload quan trọng nhất, với thời gian phản hồi nhanh nhất.
 
-> **Tên plan cũ:** Developer, Business và Enterprise On-Ramp sẽ ngừng vào ngày 1/1/2027. Khách hàng Developer và Business có thể chuyển sang Business Support+, còn khách hàng Enterprise On-Ramp đang được chuyển sang Enterprise Support. Nhiều câu hỏi luyện tập được viết trước thay đổi này. Nếu gặp tên cũ, logic vẫn giữ nguyên: plan trả phí rẻ nhất dành cho test và phát triển, Business là plan đầu vào cho production với phone và chat 24/7, Enterprise On-Ramp có một nhóm TAM dùng chung, và Enterprise có TAM riêng.
+> **Tên plan cũ:** Developer, Business và Enterprise On-Ramp ngừng từ ngày 1/1/2027. Khách hàng Developer và Business có thể chuyển sang Business Support+, còn khách hàng Enterprise On-Ramp được chuyển sang Enterprise Support. Nhiều câu hỏi luyện tập được viết trước thay đổi này. Nếu gặp tên cũ, logic vẫn giữ nguyên: plan trả phí rẻ nhất dành cho test và phát triển, Business là plan đầu vào cho production với phone và chat 24/7, Enterprise On-Ramp có một nhóm TAM dùng chung, và Enterprise có TAM riêng.
 
 Giá và chi tiết plan có thể thay đổi. Hãy kiểm tra [trang so sánh AWS Support plan](https://aws.amazon.com/premiumsupport/plans/) trước khi đi thi.
 

@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Phần 5: IAM và các dịch vụ bảo mật của AWS"
-description: "Quy tắc cho root user, IAM user, group, role và policy, least privilege và MFA, IAM Identity Center, cùng bản đồ các dịch vụ bảo mật của AWS (Shield, WAF, GuardDuty, Inspector, Macie, Security Hub, Detective) cho kỳ thi CLF-C02."
-published: 2026-12-26
-pubDate: 2026-12-26T13:00:00.000Z
+title: "AWS CLF-C02 Phần 5: IAM và dịch vụ bảo mật"
+description: "Quy tắc cho root user, IAM user, group, role, policy, MFA, và cách phân biệt GuardDuty, Inspector, Macie, Shield, WAF cho kỳ thi CLF-C02."
+published: 2026-12-26T05:00:00.000Z
+pubDate: 2026-12-26T05:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-05-iam-security-services-vi
 tags:
   - aws
@@ -19,7 +19,7 @@ series:
   total: 10
 ---
 
-Phần 4 đã vạch ranh giới giữa phần AWS bảo vệ và phần bạn phải tự bảo vệ. Phần này nói về các công cụ bạn dùng ở phía của mình. Chúng ta vẫn ở Domain 2, **Security and Compliance** (30% đề, domain lớn nhất), và xem hai mảng: **identity** (ai được làm gì) và các **dịch vụ bảo mật** dùng để phát hiện và chặn mối đe dọa.
+Phần 4 đã vạch ranh giới giữa phần AWS bảo vệ và phần bạn phải tự bảo vệ. Phần này nói về các công cụ bạn dùng ở phía của mình. Chúng ta vẫn ở Domain 2, **Security and Compliance** (30% đề, domain lớn thứ hai), và xem hai mảng: **identity** (ai được làm gì) và các **dịch vụ bảo mật** dùng để phát hiện và chặn mối đe dọa.
 
 Có rất nhiều dịch vụ bảo mật với tên na ná nhau. Mẹo cho kỳ thi là nhớ một câu ngắn cho mỗi dịch vụ và từ khóa dẫn tới nó.
 
@@ -211,6 +211,13 @@ Nhớ lại shared responsibility model: cấu hình security group và NACL là
 - C. AWS IAM Identity Center
 - D. AWS Secrets Manager
 
+**7.** Những việc nào sau đây là thực hành được khuyến nghị cho root user của AWS account? (Chọn HAI.)
+- A. Tạo access key cho các script tự động
+- B. Bật MFA
+- C. Dùng nó để quản trị hằng ngày
+- D. Chỉ dùng cho những tác vụ bắt buộc cần root
+- E. Chia sẻ mật khẩu cho team vận hành
+
 <details>
 <summary>Đáp án</summary>
 
@@ -220,6 +227,7 @@ Nhớ lại shared responsibility model: cấu hình security group và NACL là
 4. **A.** GuardDuty là dịch vụ phát hiện mối đe dọa. Detective dùng để điều tra finding sau đó.
 5. **B.** NACL có deny rule ở cấp subnet. Security group chỉ có allow rule.
 6. **C.** IAM Identity Center cung cấp single sign-on cho nhiều AWS account. Cognito dành cho người dùng cuối của ứng dụng.
+7. **B và D.** Bảo vệ root user bằng MFA và chỉ dùng cho tác vụ bắt buộc root. AWS khuyên không tạo access key cho root, không dùng hằng ngày và không chia sẻ thông tin đăng nhập.
 
 </details>
 

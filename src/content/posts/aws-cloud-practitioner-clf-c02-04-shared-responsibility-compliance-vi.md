@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Phần 4: Shared Responsibility Model, governance và compliance"
-description: "Ai bảo mật cái gì trên AWS, trách nhiệm thay đổi thế nào giữa EC2, RDS, Lambda và S3, tìm báo cáo compliance ở đâu, CloudTrail vs CloudWatch vs Config, AWS Organizations và SCP, Control Tower, và mã hóa với KMS."
-published: 2026-12-26
-pubDate: 2026-12-26T12:00:00.000Z
+title: "AWS CLF-C02 Phần 4: Shared responsibility và compliance"
+description: "Ai bảo mật cái gì trên AWS, CloudTrail vs CloudWatch vs Config, AWS Artifact, Organizations và SCP, mã hóa với KMS cho kỳ thi CLF-C02."
+published: 2026-12-26T04:00:00.000Z
+pubDate: 2026-12-26T04:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-04-shared-responsibility-compliance-vi
 tags:
   - aws
@@ -20,7 +20,7 @@ series:
   total: 10
 ---
 
-Xong Domain 1, giờ chúng ta sang Domain 2, **Security and Compliance**, domain lớn nhất của đề với 30%. Phần này đi qua phần nền tảng:
+Xong Domain 1, giờ chúng ta sang Domain 2, **Security and Compliance**, domain lớn thứ hai của đề với 30%. Phần này đi qua phần nền tảng:
 
 - **2.1** AWS shared responsibility model.
 - **2.2** Các khái niệm security, governance và compliance: báo cáo compliance nằm ở đâu, audit và logging, governance nhiều account, và mã hóa.

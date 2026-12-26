@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Part 10: Billing, Pricing and Support"
-description: "On-Demand vs Savings Plans vs Reserved Instances vs Spot, the new Free Tier, Cost Explorer vs Budgets vs Pricing Calculator, consolidated billing, the current AWS Support plans and where to get help, explained for the CLF-C02 exam."
-published: 2026-12-26
-pubDate: 2026-12-26T18:00:00.000Z
+title: "AWS CLF-C02 Part 10: Billing, Pricing and Support"
+description: "Savings Plans vs Reserved vs Spot, the new Free Tier, Cost Explorer vs Budgets, and the current AWS Support plans, explained for the CLF-C02 exam."
+published: 2026-12-26T10:00:00.000Z
+pubDate: 2026-12-26T10:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-10-billing-pricing-support
 tags:
   - aws
@@ -149,7 +149,7 @@ What to remember:
 - **Designated TAM** = Enterprise Support or higher. Enterprise Support also includes AWS Security Incident Response.
 - **Unified Operations** is for the most mission-critical workloads, with the fastest response.
 
-> **Older plan names:** Developer, Business and Enterprise On-Ramp are being discontinued on January 1, 2027. Developer and Business customers can move to Business Support+, and Enterprise On-Ramp customers are being moved to Enterprise Support. Many practice questions were written before this change. If you see the old names, the logic still holds: the cheapest paid plan was for testing and development, Business was the entry plan for production with 24/7 phone and chat, Enterprise On-Ramp had a pool of TAMs, and Enterprise had a designated TAM.
+> **Older plan names:** Developer, Business and Enterprise On-Ramp are discontinued as of January 1, 2027. Developer and Business customers can move to Business Support+, and Enterprise On-Ramp customers are moved to Enterprise Support. Many practice questions were written before this change. If you see the old names, the logic still holds: the cheapest paid plan was for testing and development, Business was the entry plan for production with 24/7 phone and chat, Enterprise On-Ramp had a pool of TAMs, and Enterprise had a designated TAM.
 
 Prices and plan details change. Check the [AWS Support plan comparison](https://aws.amazon.com/premiumsupport/plans/) before you sit the exam.
 

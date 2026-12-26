@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Phần 6: Hạ tầng toàn cầu và các cách triển khai trên AWS"
-description: "Region, Availability Zone, edge location, Local Zone, Wavelength và Outposts, cách chọn Region, cùng các cách triển khai và kết nối tới AWS (console, CLI, SDK, CloudFormation, CDK, VPN, Direct Connect) cho kỳ thi CLF-C02."
-published: 2026-12-26
-pubDate: 2026-12-26T14:00:00.000Z
+title: "AWS CLF-C02 Phần 6: Hạ tầng toàn cầu và triển khai"
+description: "Region, Availability Zone, edge location, Outposts, cách chọn Region, và các cách triển khai, kết nối tới AWS cho kỳ thi CLF-C02."
+published: 2026-12-26T06:00:00.000Z
+pubDate: 2026-12-26T06:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-06-global-infrastructure-deployment-vi
 tags:
   - aws

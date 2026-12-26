@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Part 4: Shared Responsibility Model, Governance and Compliance"
-description: "Who secures what on AWS, how responsibility shifts between EC2, RDS, Lambda and S3, where to find compliance reports, CloudTrail vs CloudWatch vs Config, AWS Organizations and SCPs, Control Tower, and encryption with KMS."
-published: 2026-12-26
-pubDate: 2026-12-26T12:00:00.000Z
+title: "AWS CLF-C02 Part 4: Shared Responsibility and Compliance"
+description: "Who secures what on AWS, CloudTrail vs CloudWatch vs Config, AWS Artifact, Organizations and SCPs, and encryption with KMS for CLF-C02."
+published: 2026-12-26T04:00:00.000Z
+pubDate: 2026-12-26T04:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-04-shared-responsibility-compliance
 tags:
   - aws
@@ -20,7 +20,7 @@ series:
   total: 10
 ---
 
-With Domain 1 done, we move to Domain 2, **Security and Compliance**, the largest domain on the exam at 30%. This part covers the foundations:
+With Domain 1 done, we move to Domain 2, **Security and Compliance**, the second-largest domain on the exam at 30%. This part covers the foundations:
 
 - **2.1** The AWS shared responsibility model.
 - **2.2** Security, governance and compliance concepts: where compliance reports live, auditing and logging, multi-account governance, and encryption.

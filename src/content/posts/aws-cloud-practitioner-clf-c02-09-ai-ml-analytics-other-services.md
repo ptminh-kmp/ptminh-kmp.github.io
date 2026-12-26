@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Part 9: AI/ML, Analytics and Other Service Categories"
-description: "SageMaker AI vs Bedrock, the ready-made AI services, Athena vs Glue vs EMR vs Kinesis, SQS vs SNS vs EventBridge, CloudWatch, developer tools, WorkSpaces and IoT: how to recognize each one in a CLF-C02 question."
-published: 2026-12-26
-pubDate: 2026-12-26T17:00:00.000Z
+title: "AWS CLF-C02 Part 9: AI/ML, Analytics and Other Services"
+description: "SageMaker AI vs Bedrock, Athena vs Glue vs EMR, SQS vs SNS vs EventBridge, and more: how to recognize each service in a CLF-C02 question."
+published: 2026-12-26T09:00:00.000Z
+pubDate: 2026-12-26T09:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-09-ai-ml-analytics-other-services
 tags:
   - aws
@@ -224,15 +224,23 @@ Keywords: "billions of devices", "sensor data", "process data at the edge".
 - C. Amazon Connect
 - D. AWS CloudShell
 
+**7.** A team wants to turn recorded support calls into text and then measure customer sentiment, without training any model. Which services should it use? (Choose TWO.)
+- A. Amazon Polly
+- B. Amazon Transcribe
+- C. Amazon Rekognition
+- D. Amazon Comprehend
+- E. Amazon SageMaker AI
+
 <details>
 <summary>Answers</summary>
 
 1. **B.** Bedrock gives API access to foundation models with no infrastructure to manage. SageMaker AI is for building and training your own models.
 2. **C.** Textract extracts text, forms and tables from scanned documents. Rekognition analyzes images for objects and faces, not document fields.
-3. **B.** Athena is serverless SQL directly on S3. EMR and Redshift need clusters, and Glue is for ETL and cataloging.
+3. **B.** Athena is serverless SQL directly on S3. EMR is for big data processing with Spark or Hadoop, Redshift is a data warehouse, and Glue is for ETL and cataloging.
 4. **B.** An SQS queue buffers messages so the consumer processes them at its own pace. That is decoupling.
 5. **A.** SNS pushes one message to many subscribers, including email, Lambda and SQS.
 6. **A.** WorkSpaces is the managed virtual desktop service.
+7. **B and D.** Transcribe converts speech to text, and Comprehend detects sentiment in that text. Polly goes the other way, from text to speech.
 
 </details>
 

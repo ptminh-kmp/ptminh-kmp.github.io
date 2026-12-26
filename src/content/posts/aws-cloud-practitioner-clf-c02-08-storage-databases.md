@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Part 8: Storage and Database Services"
-description: "S3 and its storage classes, lifecycle rules, EBS, EFS, FSx, Storage Gateway and AWS Backup, plus RDS, Aurora, DynamoDB, ElastiCache, Redshift, DocumentDB, Neptune and DMS, explained for the CLF-C02 exam."
-published: 2026-12-26
-pubDate: 2026-12-26T16:00:00.000Z
+title: "AWS CLF-C02 Part 8: Storage and Databases"
+description: "S3 storage classes, EBS, EFS, FSx and AWS Backup, plus RDS, Aurora, DynamoDB, ElastiCache, Redshift and DMS, explained for the CLF-C02 exam."
+published: 2026-12-26T08:00:00.000Z
+pubDate: 2026-12-26T08:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-08-storage-databases
 tags:
   - aws
@@ -40,7 +40,7 @@ Before looking at services, know the three storage types. Most questions hinge o
 **Amazon Simple Storage Service (S3)** is object storage with virtually unlimited capacity.
 
 - Data is stored as **objects** inside **buckets**. A bucket lives in one Region you choose.
-- A single object can be up to **5 TB**.
+- A single object can be up to **50 TB** (raised from 5 TB in December 2025; older study material still says 5 TB).
 - S3 is designed for **99.999999999% (11 nines) durability**.
 - New objects are **encrypted by default** with server-side encryption (SSE-S3). You can choose AWS KMS keys instead.
 - **S3 Block Public Access** helps stop buckets from being exposed by mistake.
@@ -253,6 +253,13 @@ Fraud detection is a nice example from banking. Finding rings of accounts, devic
 - C. Amazon S3 Transfer Acceleration
 - D. Amazon ElastiCache
 
+**7.** Which of the following AWS services provide shared file storage? (Choose TWO.)
+- A. Amazon EFS
+- B. Amazon EBS
+- C. Amazon FSx
+- D. Amazon DynamoDB
+- E. EC2 instance store
+
 <details>
 <summary>Answers</summary>
 
@@ -262,6 +269,7 @@ Fraud detection is a nice example from banking. Finding rings of accounts, devic
 4. **C.** DynamoDB is serverless, key-value and document, with single-digit millisecond performance.
 5. **B.** Tape Gateway presents a virtual tape library to existing backup software and stores tapes in S3.
 6. **A.** Different engines means a heterogeneous migration: convert the schema, then use DMS to move the data while the source keeps running.
+7. **A and C.** EFS and FSx are managed file systems. EBS and instance store are block storage, and DynamoDB is a NoSQL database.
 
 </details>
 

@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Part 6: Global Infrastructure and Ways to Deploy on AWS"
-description: "Regions, Availability Zones, edge locations, Local Zones, Wavelength and Outposts, how to choose a Region, and the ways to deploy and connect to AWS (console, CLI, SDK, CloudFormation, CDK, VPN, Direct Connect) for the CLF-C02 exam."
-published: 2026-12-26
-pubDate: 2026-12-26T14:00:00.000Z
+title: "AWS CLF-C02 Part 6: Global Infrastructure and Deployment"
+description: "Regions, Availability Zones, edge locations and Outposts, how to choose a Region, and the ways to deploy and connect to AWS for CLF-C02."
+published: 2026-12-26T06:00:00.000Z
+pubDate: 2026-12-26T06:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-06-global-infrastructure-deployment
 tags:
   - aws

@@ -1,8 +1,8 @@
 ---
-title: "AWS Cloud Practitioner (CLF-C02) — Part 5: IAM and AWS Security Services"
-description: "Root user rules, IAM users, groups, roles and policies, least privilege and MFA, IAM Identity Center, plus a map of AWS security services (Shield, WAF, GuardDuty, Inspector, Macie, Security Hub, Detective) for the CLF-C02 exam."
-published: 2026-12-26
-pubDate: 2026-12-26T13:00:00.000Z
+title: "AWS CLF-C02 Part 5: IAM and Security Services"
+description: "Root user rules, IAM users, groups, roles and policies, MFA, and how to tell GuardDuty, Inspector, Macie, Shield and WAF apart for CLF-C02."
+published: 2026-12-26T05:00:00.000Z
+pubDate: 2026-12-26T05:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-05-iam-security-services
 tags:
   - aws
@@ -19,7 +19,7 @@ series:
   total: 10
 ---
 
-Part 4 drew the line between what AWS secures and what you secure. This part covers the tools you use on your side of that line. We stay in Domain 2, **Security and Compliance** (30% of the exam, the largest domain), and look at two things: **identity** (who can do what) and the **security services** that detect and block threats.
+Part 4 drew the line between what AWS secures and what you secure. This part covers the tools you use on your side of that line. We stay in Domain 2, **Security and Compliance** (30% of the exam, the second-largest domain), and look at two things: **identity** (who can do what) and the **security services** that detect and block threats.
 
 There are many security services with similar names. The trick for the exam is to learn one short sentence per service and the keyword that points to it.
 
@@ -211,6 +211,13 @@ Remember the shared responsibility model: configuring security groups and NACLs 
 - C. AWS IAM Identity Center
 - D. AWS Secrets Manager
 
+**7.** Which of the following are recommended practices for the AWS account root user? (Choose TWO.)
+- A. Create access keys for automation scripts
+- B. Enable MFA
+- C. Use it for daily administration
+- D. Use it only for tasks that require it
+- E. Share its password with the operations team
+
 <details>
 <summary>Answers</summary>
 
@@ -220,6 +227,7 @@ Remember the shared responsibility model: configuring security groups and NACLs 
 4. **A.** GuardDuty is the threat detection service. Detective is for investigating findings afterwards.
 5. **B.** NACLs support deny rules at the subnet level. Security groups only have allow rules.
 6. **C.** IAM Identity Center provides single sign-on across many AWS accounts. Cognito is for end users of your applications.
+7. **B and D.** Protect the root user with MFA and keep it for root-only tasks. AWS advises against root access keys, daily use and shared credentials.
 
 </details>
 
