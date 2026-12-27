@@ -10,11 +10,20 @@ export function getPostLang(post: any): string {
     return 'vi';
 }
 
+// Vietnam is UTC+7: a post goes live once its `published` date has begun there.
+const SITE_UTC_OFFSET_MS = 7 * 60 * 60 * 1000;
+
+/** Production builds leave out drafts and posts dated in the future. */
+function isPublished(data: CollectionEntry<"posts">["data"]): boolean {
+	if (!import.meta.env.PROD) return true;
+	if (data.draft) return false;
+	return data.published.getTime() - SITE_UTC_OFFSET_MS <= Date.now();
+}
+
 // // Retrieve posts and sort them by publication date
 async function getRawSortedPosts(lang?: string) {
 	const allBlogPosts = await getCollection("posts", ({ data, id }) => {
-		const isNotDraft = import.meta.env.PROD ? data.draft !== true : true;
-        if (!isNotDraft) return false;
+		if (!isPublished(data)) return false;
         if (lang) {
             return getPostLang({ data, id }) === lang;
         }
@@ -65,8 +74,7 @@ export type Tag = {
 
 export async function getTagList(lang?: string): Promise<Tag[]> {
 	const allBlogPosts = await getCollection<"posts">("posts", ({ data, id }) => {
-		const isNotDraft = import.meta.env.PROD ? data.draft !== true : true;
-        if (!isNotDraft) return false;
+		if (!isPublished(data)) return false;
         if (lang) {
             return getPostLang({ data, id }) === lang;
         }
@@ -97,8 +105,7 @@ export type Category = {
 
 export async function getCategoryList(lang?: string): Promise<Category[]> {
 	const allBlogPosts = await getCollection<"posts">("posts", ({ data, id }) => {
-		const isNotDraft = import.meta.env.PROD ? data.draft !== true : true;
-        if (!isNotDraft) return false;
+		if (!isPublished(data)) return false;
         if (lang) {
             return getPostLang({ data, id }) === lang;
         }

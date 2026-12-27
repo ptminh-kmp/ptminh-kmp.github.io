@@ -2,7 +2,6 @@
 title: "AWS CLF-C02 Part 5: IAM and Security Services"
 description: "Root user rules, IAM users, groups, roles and policies, MFA, and how to tell GuardDuty, Inspector, Macie, Shield and WAF apart for CLF-C02."
 published: 2027-01-02T01:00:00.000Z
-draft: true
 pubDate: 2027-01-02T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-05-iam-security-services
 tags:

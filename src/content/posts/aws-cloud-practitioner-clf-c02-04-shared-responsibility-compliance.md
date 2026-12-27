@@ -2,7 +2,6 @@
 title: "AWS CLF-C02 Part 4: Shared Responsibility and Compliance"
 description: "Who secures what on AWS, CloudTrail vs CloudWatch vs Config, AWS Artifact, Organizations and SCPs, and encryption with KMS for CLF-C02."
 published: 2026-12-31T01:00:00.000Z
-draft: true
 pubDate: 2026-12-31T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-04-shared-responsibility-compliance
 tags:

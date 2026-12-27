@@ -2,7 +2,6 @@
 title: "AWS CLF-C02 Phần 4: Shared responsibility và compliance"
 description: "Ai bảo mật cái gì trên AWS, CloudTrail vs CloudWatch vs Config, AWS Artifact, Organizations và SCP, mã hóa với KMS cho kỳ thi CLF-C02."
 published: 2026-12-31T01:00:00.000Z
-draft: true
 pubDate: 2026-12-31T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-04-shared-responsibility-compliance-vi
 tags:

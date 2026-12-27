@@ -2,7 +2,6 @@
 title: "AWS CLF-C02 Part 8: Storage and Databases"
 description: "S3 storage classes, EBS, EFS, FSx and AWS Backup, plus RDS, Aurora, DynamoDB, ElastiCache, Redshift and DMS, explained for the CLF-C02 exam."
 published: 2027-01-09T01:00:00.000Z
-draft: true
 pubDate: 2027-01-09T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-08-storage-databases
 tags:

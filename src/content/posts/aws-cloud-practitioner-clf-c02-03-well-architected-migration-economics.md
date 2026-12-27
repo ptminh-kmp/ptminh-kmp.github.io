@@ -2,7 +2,6 @@
 title: "AWS CLF-C02 Part 3: Well-Architected, Migration, Economics"
 description: "The six Well-Architected pillars, AWS CAF, the 7 Rs of migration, and cloud economics (TCO, BYOL, rightsizing) for the CLF-C02 exam."
 published: 2026-12-29T01:00:00.000Z
-draft: true
 pubDate: 2026-12-29T01:00:00.000Z
 slug: aws-cloud-practitioner-clf-c02-03-well-architected-migration-economics
 tags:

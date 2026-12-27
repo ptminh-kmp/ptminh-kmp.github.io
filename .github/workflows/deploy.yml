@@ -5,6 +5,9 @@ on:
   # Using a different branch name? Replace `main` with your branch’s name
   push:
     branches: [ main ]
+  # Rebuild every morning (08:17 in Vietnam) so posts dated today go live
+  schedule:
+    - cron: "17 1 * * *"
   # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
 
@@ -13,6 +16,11 @@ permissions:
   contents: read
   pages: write
   id-token: write
+
+# Never let an older run finish last and overwrite a newer deploy
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build:
