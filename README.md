@@ -63,6 +63,8 @@ lang: jp      # Set only if the post's language differs from the site's language
 ---
 ```
 
+To schedule a post, set `published` to a future date and leave `draft` off. Production builds hide it until that day (Vietnam time), and the daily deploy publishes it.
+
 ## 🧩 Markdown Extended Syntax
 
 In addition to Astro's default support for [GitHub Flavored Markdown](https://github.github.com/gfm/), several extra Markdown features are included:
