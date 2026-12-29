@@ -5,9 +5,11 @@ on:
   # Using a different branch name? Replace `main` with your branch’s name
   push:
     branches: [ main ]
-  # Rebuild every morning (08:17 in Vietnam) so posts dated today go live
+  # Rebuild several times a day so posts dated today go live. GitHub can start
+  # scheduled runs hours late or skip them, so one run a day is not enough.
+  # Vietnam time: 01:23, 03:23, 05:23, 07:23, 09:23, 12:23, 16:23
   schedule:
-    - cron: "17 1 * * *"
+    - cron: "23 0,2,5,9,18,20,22 * * *"
   # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
 

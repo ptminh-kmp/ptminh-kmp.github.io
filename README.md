@@ -63,7 +63,7 @@ lang: jp      # Set only if the post's language differs from the site's language
 ---
 ```
 
-To schedule a post, set `published` to a future date and leave `draft` off. Production builds hide it until that day (Vietnam time), and the daily deploy publishes it.
+To schedule a post, set `published` to a future date and leave `draft` off. Production builds hide it until that day (Vietnam time), and the next scheduled deploy that day publishes it. GitHub can start scheduled runs late; to publish right away, run the "Deploy to GitHub Pages" workflow from the Actions tab.
 
 ## 🧩 Markdown Extended Syntax
 
